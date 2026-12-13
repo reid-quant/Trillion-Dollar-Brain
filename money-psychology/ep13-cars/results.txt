@@ -1,0 +1,6 @@
+Driver 1 average monthly car cost 1,205; Driver 2 397; average difference 808/month
+Driver 1 yearly car cost yr1 13,680; used car yr2 1,555
+30-year gap (Driver 2's invested difference): median $712,182; >$300k in 96% of runs; >$500k in 77%
+25-75%: $511,716 - $997,430
+Script's $450/month difference (growing 0.0%/yr): median $448,549; >$300k in 77%; >$500k in 42%
+Script's $450/month difference (growing 2.5%/yr): median $599,042; >$300k in 92%; >$500k in 64%

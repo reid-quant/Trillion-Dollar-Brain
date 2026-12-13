@@ -1,0 +1,3 @@
+0->100k 6.6 yrs; 100k->200k 4.2; 200k->300k 2.8; 0->1M 26.8 yrs
+share of the first $100k that came from deposits: median 78%
+first 100k share of the 1M journey: 25%
