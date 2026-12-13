@@ -1,0 +1,5 @@
+start $   10,000: single shock bigger than net worth 78.3% of runs | shock >=25% of net worth 97.6% | growth alone >= $20k 0.3% of years | |swing|>=$50k 0.0% of years | 4% draw >= $32k core 0.0% of years | growth >= $20k with draw 0.1% | median end (no draw) $-2,294
+start $  100,000: single shock bigger than net worth 1.6% of runs | shock >=25% of net worth 14.1% | growth alone >= $20k 27.1% of years | |swing|>=$50k 5.9% of years | 4% draw >= $32k core 0.0% of years | growth >= $20k with draw 20.5% | median end (no draw) $156,754
+start $  500,000: single shock bigger than net worth 0.0% of runs | shock >=25% of net worth 0.0% | growth alone >= $20k 60.7% of years | |swing|>=$50k 66.6% of years | 4% draw >= $32k core 12.6% of years | growth >= $20k with draw 59.0% | median end (no draw) $928,473
+start $1,000,000: single shock bigger than net worth 0.0% of runs | shock >=25% of net worth 0.0% | growth alone >= $20k 64.6% of years | |swing|>=$50k 83.1% of years | 4% draw >= $32k core 85.0% of years | growth >= $20k with draw 63.8% | median end (no draw) $1,891,418
+8% year on $30k: 2400.0  on $100k: 8000.0
