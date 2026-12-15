@@ -1,0 +1,745 @@
+1
+00:00:00,000 --> 00:00:03,180
+Picture the moment every burnt-out
+employee daydreams about.
+
+2
+00:00:03,520 --> 00:00:06,060
+You walk into your boss's
+office, hand in your badge,
+
+3
+00:00:06,240 --> 00:00:07,800
+and bet everything on yourself.
+
+4
+00:00:08,320 --> 00:00:10,080
+No safety net. Burn the boats.
+
+5
+00:00:10,920 --> 00:00:14,380
+Every podcast billionaire tells
+you that's how legends are made.
+
+6
+00:00:14,920 --> 00:00:17,800
+So we tested it across twenty
+thousand simulated founders.
+
+7
+00:00:18,660 --> 00:00:20,280
+Burning the boats didn't
+make them fearless.
+
+8
+00:00:20,800 --> 00:00:22,760
+It made three out of
+five of them go broke.
+
+9
+00:00:23,480 --> 00:00:26,820
+Here's why advice from famous
+founders is so dangerous.
+
+10
+00:00:27,240 --> 00:00:29,440
+You only ever hear from
+the ones who survived.
+
+11
+00:00:30,140 --> 00:00:34,280
+Back in World War Two, a mathematician
+named Abraham Wald was asked to add
+
+12
+00:00:34,300 --> 00:00:36,060
+armor to returning bomber planes.
+
+13
+00:00:36,600 --> 00:00:39,980
+Engineers wanted to reinforce
+the spots full of bullet holes.
+
+14
+00:00:40,440 --> 00:00:44,840
+Wald told them to armor the spots with
+no holes—because the planes hit there
+
+15
+00:00:44,860 --> 00:00:45,880
+never made it home.
+
+16
+00:00:46,560 --> 00:00:48,920
+Startup advice works the exact same way.
+
+17
+00:00:49,060 --> 00:00:52,310
+Nobody books a podcast tour to talk
+about the thirty-five thousand dollars
+
+18
+00:00:52,380 --> 00:00:55,350
+they burned before quietly
+updating their résumé.
+
+19
+00:00:55,580 --> 00:00:58,920
+So we built a five-year simulation
+for twenty thousand founders,
+
+20
+00:00:59,060 --> 00:01:01,740
+each starting with thirty-five
+thousand dollars in savings,
+
+21
+00:01:02,100 --> 00:01:05,340
+normal living bills, and the
+exact same business odds.
+
+22
+00:01:05,900 --> 00:01:09,040
+In path one, the founder
+quits cold turkey on day one.
+
+23
+00:01:09,320 --> 00:01:12,280
+In path two, the side-builder
+keeps their day job—
+
+24
+00:01:12,440 --> 00:01:16,180
+building slower at sixty percent
+speed—and only quits once the business
+
+25
+00:01:16,200 --> 00:01:20,320
+actually replaces their core bills,
+or walks away at month eighteen if it
+
+26
+00:01:20,340 --> 00:01:21,440
+never catches fire.
+
+27
+00:01:21,780 --> 00:01:25,160
+Cold turkey survived only about
+thirty-nine percent of the time—
+
+28
+00:01:25,180 --> 00:01:28,700
+and ran completely out of cash
+in about three out of five runs.
+
+29
+00:01:29,400 --> 00:01:32,720
+The side-builder made it full-time
+in about fifty-two percent of runs,
+
+30
+00:01:32,900 --> 00:01:36,894
+went broke in zero percent, and finished
+with a median of about a hundred and
+
+31
+00:01:36,914 --> 00:01:38,720
+twenty-five thousand dollars in the bank.
+
+32
+00:01:39,520 --> 00:01:40,320
+Same ideas.
+
+33
+00:01:40,960 --> 00:01:41,560
+Same talent.
+
+34
+00:01:42,040 --> 00:01:44,890
+About a third better odds of
+actually escaping the nine-to-five,
+
+35
+00:01:45,020 --> 00:01:47,180
+and zero chance of going broke.
+
+36
+00:01:47,900 --> 00:01:50,740
+Here are the seven reasons
+why—and in chapter four,
+
+37
+00:01:51,060 --> 00:01:54,020
+you'll see why keeping your job
+actually makes your business better,
+
+38
+00:01:54,240 --> 00:01:55,460
+not just your bank account.
+
+39
+00:01:55,980 --> 00:01:58,080
+Notice how movies frame quitting your job.
+
+40
+00:01:58,320 --> 00:01:59,520
+Staying feels timid.
+
+41
+00:01:59,780 --> 00:02:00,880
+Quitting feels bold.
+
+42
+00:02:01,580 --> 00:02:05,440
+Now look at what actually happens in
+month six when your rent is due and your
+
+43
+00:02:05,460 --> 00:02:07,860
+new business has brought
+in eight hundred dollars.
+
+44
+00:02:08,040 --> 00:02:10,260
+Suddenly you aren't
+thinking like a founder.
+
+45
+00:02:10,560 --> 00:02:12,820
+You're thinking like someone
+trying to pay rent next Tuesday.
+
+46
+00:02:13,600 --> 00:02:17,300
+In our simulation, cold-turkey founders
+burned through thirty-five thousand
+
+47
+00:02:17,320 --> 00:02:21,840
+dollars way faster than they expected—not
+because their idea was terrible,
+
+48
+00:02:22,040 --> 00:02:25,720
+but because a real business takes time
+to find customers while rent shows up
+
+49
+00:02:25,740 --> 00:02:27,440
+every thirty days without fail.
+
+50
+00:02:28,180 --> 00:02:30,700
+When your personal bills
+depend on a brand-new idea,
+
+51
+00:02:30,820 --> 00:02:32,760
+every slow month feels like an emergency.
+
+52
+00:02:33,460 --> 00:02:34,660
+Oxygen isn't cowardly.
+
+53
+00:02:35,320 --> 00:02:38,360
+Oxygen is what keeps you alive long
+enough to figure out what customers
+
+54
+00:02:38,380 --> 00:02:39,440
+actually want.
+
+55
+00:02:39,980 --> 00:02:43,920
+Ask a room full of new founders what
+percentage of small businesses fail,
+
+56
+00:02:44,240 --> 00:02:45,580
+and they'll tell you half.
+
+57
+00:02:45,860 --> 00:02:47,800
+Then ask them their
+own odds of succeeding.
+
+58
+00:02:48,380 --> 00:02:50,380
+Almost everyone says ninety percent.
+
+59
+00:02:50,640 --> 00:02:54,927
+Psychologists call this optimism bias,
+and a classic study of nearly three
+
+60
+00:02:54,947 --> 00:02:59,320
+thousand entrepreneurs found that over
+eighty percent rated their own odds of
+
+61
+00:02:59,340 --> 00:03:03,880
+success at seventy percent or
+higher—even though they rated the odds of
+
+62
+00:03:03,900 --> 00:03:05,820
+businesses like theirs far lower.
+
+63
+00:03:06,420 --> 00:03:08,160
+Optimism is great for starting.
+
+64
+00:03:08,440 --> 00:03:09,900
+It's terrible for budgeting.
+
+65
+00:03:10,000 --> 00:03:13,980
+It makes you plan for the best-case
+timeline—customers by month three,
+
+66
+00:03:14,160 --> 00:03:18,620
+profit by month six—when real businesses
+usually take twice as long and cost
+
+67
+00:03:18,640 --> 00:03:19,640
+twice as much.
+
+68
+00:03:20,120 --> 00:03:23,660
+Keep the optimism in your vision,
+and put pessimism in your spreadsheet.
+
+69
+00:03:24,260 --> 00:03:27,000
+Assume revenue arrives at
+half the speed you hope,
+
+70
+00:03:27,180 --> 00:03:29,580
+and plan your cash around
+that version of reality.
+
+71
+00:03:30,420 --> 00:03:35,220
+We love the myth of the fearless college
+dropout sleeping on a friend's couch.
+
+72
+00:03:35,740 --> 00:03:39,820
+Yet when researchers actually checked
+the data, reality looked completely
+
+73
+00:03:39,840 --> 00:03:40,580
+different.
+
+74
+00:03:40,800 --> 00:03:44,680
+In two thousand fourteen, two
+management researchers tracked over five
+
+75
+00:03:44,700 --> 00:03:47,940
+thousand people starting
+businesses in the United States.
+
+76
+00:03:48,460 --> 00:03:52,700
+They compared founders who quit their
+day jobs immediately against "hybrid
+
+77
+00:03:52,720 --> 00:03:56,320
+entrepreneurs" who kept their
+jobs while launching on the side.
+
+78
+00:03:56,740 --> 00:04:00,620
+The founders who kept their day jobs
+were thirty-three percent less likely to
+
+79
+00:04:00,640 --> 00:04:01,100
+fail.
+
+80
+00:04:01,460 --> 00:04:04,940
+Not slightly safer—a full
+third better odds of surviving.
+
+81
+00:04:05,500 --> 00:04:07,340
+Even famous names followed this script.
+
+82
+00:04:07,680 --> 00:04:10,460
+Phil Knight sold running shoes out
+of his trunk while working as an
+
+83
+00:04:10,480 --> 00:04:10,920
+accountant.
+
+84
+00:04:11,380 --> 00:04:13,800
+Pierre Omidyar built eBay
+on nights and weekends.
+
+85
+00:04:14,380 --> 00:04:17,080
+Keeping your paycheck isn't a sign
+you don't believe in yourself.
+
+86
+00:04:17,560 --> 00:04:21,360
+It's how you buy yourself time to test
+whether the market believes in you too.
+
+87
+00:04:21,980 --> 00:04:25,980
+Remember the twist we teased earlier—that
+keeping your job actually makes the
+
+88
+00:04:26,000 --> 00:04:27,440
+business itself stronger?
+
+89
+00:04:28,140 --> 00:04:28,700
+Here's why.
+
+90
+00:04:29,340 --> 00:04:32,880
+When you have zero income coming in,
+you say yes to terrible clients.
+
+91
+00:04:33,380 --> 00:04:36,880
+You slash your prices just to close
+a sale before the first of the month.
+
+92
+00:04:37,040 --> 00:04:41,080
+You chase quick cash instead of building
+something people genuinely love.
+
+93
+00:04:41,520 --> 00:04:45,480
+Researchers studying scarcity found
+that financial stress consumes mental
+
+94
+00:04:45,500 --> 00:04:49,800
+bandwidth—effectively dropping
+problem-solving ability the exact same way
+
+95
+00:04:49,820 --> 00:04:51,560
+losing a full night of sleep does.
+
+96
+00:04:51,940 --> 00:04:55,220
+You cannot build your best work while
+your brain is screaming about next
+
+97
+00:04:55,240 --> 00:04:56,060
+month's groceries.
+
+98
+00:04:56,800 --> 00:05:00,600
+A steady paycheck acts like a silent
+investor who takes zero equity.
+
+99
+00:05:01,000 --> 00:05:03,540
+It lets you say no to bad
+deals, test real pricing,
+
+100
+00:05:03,560 --> 00:05:06,680
+and walk away from weak ideas
+without wrecking your life.
+
+101
+00:05:07,420 --> 00:05:10,080
+Now here's the hidden danger
+of building on the side:
+
+102
+00:05:10,300 --> 00:05:14,240
+dragging a dead idea along for five
+years just because it isn't bankrupting
+
+103
+00:05:14,260 --> 00:05:14,580
+you.
+
+104
+00:05:14,840 --> 00:05:17,320
+That's why our side-builder
+had one strict rule.
+
+105
+00:05:17,600 --> 00:05:21,020
+At month eighteen, if the business
+still wasn't bringing in real money,
+
+106
+00:05:21,160 --> 00:05:22,060
+they pulled the plug.
+
+107
+00:05:22,460 --> 00:05:26,020
+In our simulation, nearly forty percent
+of side-builders hit that kill switch—
+
+108
+00:05:26,040 --> 00:05:30,200
+and walked away with zero debt and
+about twenty thousand dollars more saved
+
+109
+00:05:30,220 --> 00:05:33,700
+than they started with, completely
+free to try a better idea next.
+
+110
+00:05:33,720 --> 00:05:36,480
+Cold-turkey founders
+didn't get a clean exit.
+
+111
+00:05:36,880 --> 00:05:40,040
+They rode the same dead idea
+straight into an empty bank account.
+
+112
+00:05:40,460 --> 00:05:43,580
+Set your kill switch on day one,
+before ego gets attached:
+
+113
+00:05:44,000 --> 00:05:46,180
+a clear revenue target, and a clear date.
+
+114
+00:05:46,740 --> 00:05:50,180
+So if you shouldn't quit on
+day one, when should you quit?
+
+115
+00:05:50,620 --> 00:05:54,440
+Most people wait for a feeling—a burst
+of confidence or a really bad Tuesday
+
+116
+00:05:54,460 --> 00:05:55,180
+at work.
+
+117
+00:05:55,680 --> 00:05:58,720
+Feelings are terrible exit
+signals. Numbers aren't.
+
+118
+00:05:58,960 --> 00:06:02,780
+In our simulation, the side-builder
+waited until two simple things were true:
+
+119
+00:06:02,980 --> 00:06:06,700
+the business was already generating
+steady monthly revenue close to their core
+
+120
+00:06:06,720 --> 00:06:10,480
+living costs, and they had a healthy
+cash buffer built up from keeping their
+
+121
+00:06:10,500 --> 00:06:11,000
+job.
+
+122
+00:06:11,540 --> 00:06:14,740
+Notice what happens the day you hand
+in your notice under those rules.
+
+123
+00:06:15,240 --> 00:06:16,620
+You aren't praying for a miracle.
+
+124
+00:06:17,120 --> 00:06:19,660
+You're stepping onto a bridge
+that's already holding weight.
+
+125
+00:06:20,160 --> 00:06:24,120
+Now, to be fair, there's one honest
+objection to building on the side:
+
+126
+00:06:24,360 --> 00:06:27,200
+after eight hours at a day
+job, your brain is fried.
+
+127
+00:06:27,840 --> 00:06:31,090
+That's real—and it's why our
+simulation penalized the side-builder,
+
+128
+00:06:31,120 --> 00:06:34,800
+giving them only sixty percent of
+the cold-turkey founder's speed.
+
+129
+00:06:35,320 --> 00:06:37,240
+They grew way slower in year one.
+
+130
+00:06:37,760 --> 00:06:41,020
+Yet even at sixty percent speed,
+they still came out ahead—
+
+131
+00:06:41,260 --> 00:06:43,740
+reaching full-time freedom
+about a third more often,
+
+132
+00:06:43,820 --> 00:06:48,480
+and never once going broke—because
+surviving slowly beats crashing fast.
+
+133
+00:06:49,180 --> 00:06:51,220
+You don't need forty extra hours a week.
+
+134
+00:06:51,500 --> 00:06:55,320
+You need five protected hours—Saturday
+morning before the house wakes up,
+
+135
+00:06:55,340 --> 00:06:59,260
+or one focused hour before
+work—spent talking to real customers,
+
+136
+00:06:59,580 --> 00:07:00,860
+not tweaking your logo.
+
+137
+00:07:01,200 --> 00:07:03,700
+Burning the boats makes
+a great movie scene.
+
+138
+00:07:03,900 --> 00:07:06,220
+In real life, it mostly
+just leaves you swimming.
+
+139
+00:07:06,600 --> 00:07:08,660
+Keep your day job while you test the idea.
+
+140
+00:07:08,900 --> 00:07:11,280
+Treat your paycheck like
+a zero-equity investor.
+
+141
+00:07:11,660 --> 00:07:13,360
+Set an eighteen-month kill switch.
+
+142
+00:07:13,640 --> 00:07:16,660
+And wait until real customers—not
+your own excitement—
+
+143
+00:07:17,120 --> 00:07:18,840
+prove the bridge can hold your weight.
+
+144
+00:07:19,920 --> 00:07:22,780
+And if you've been waiting to start
+because you can't afford to quit your job
+
+145
+00:07:22,800 --> 00:07:25,220
+tomorrow, you were never
+playing it too safe.
+
+146
+00:07:25,240 --> 00:07:29,080
+You were actually holding the biggest
+unfair advantage in the whole game.
+
+147
+00:07:29,500 --> 00:07:33,060
+Start small, stay paid, and let
+the math do the heavy lifting.
+
+148
+00:07:33,560 --> 00:07:36,740
+If this video brought you value, hit
+like and share it with someone who might
+
+149
+00:07:36,760 --> 00:07:37,320
+need it.
+
+150
+00:07:37,380 --> 00:07:40,840
+Maybe a friend who's one bad Monday
+away from quitting without a runway.
+
+151
+00:07:41,220 --> 00:07:44,400
+Maybe someone sitting on a great business
+idea who thinks they have to burn
+
+152
+00:07:44,420 --> 00:07:45,480
+the boats to start.
+
+153
+00:07:45,920 --> 00:07:49,100
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+154
+00:07:49,120 --> 00:07:50,100
+someone see it.
+
+155
+00:07:50,560 --> 00:07:52,660
+Thank you for staying with
+me until the very end.
+
+156
+00:07:52,960 --> 00:07:56,120
+Drop a comment below with the money
+myth you want us to test next,
+
+157
+00:07:56,620 --> 00:08:00,020
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+158
+00:08:00,040 --> 00:08:02,040
+into the hidden psychology of money.
+
+159
+00:08:02,660 --> 00:08:04,360
+Goodbye, and see you next time.

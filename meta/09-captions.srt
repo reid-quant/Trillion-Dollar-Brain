@@ -1,0 +1,750 @@
+1
+00:00:00,000 --> 00:00:03,840
+Imagine you're staring at twenty-four
+thousand dollars of debt spread across
+
+2
+00:00:03,860 --> 00:00:04,880
+four cards.
+
+3
+00:00:05,280 --> 00:00:08,740
+Every finance spreadsheet on the
+internet tells you the exact same thing:
+
+4
+00:00:09,140 --> 00:00:11,180
+attack the highest interest rate first.
+
+5
+00:00:11,680 --> 00:00:13,620
+Anything else is throwing money away.
+
+6
+00:00:14,380 --> 00:00:15,840
+There's just one problem.
+
+7
+00:00:16,140 --> 00:00:18,920
+When researchers studied real
+people trying to get out of debt,
+
+8
+00:00:19,160 --> 00:00:22,620
+the people who knocked out small accounts
+first were more likely to finish.
+
+9
+00:00:23,580 --> 00:00:26,180
+We simulated twenty thousand
+borrowers to see why.
+
+10
+00:00:26,580 --> 00:00:29,760
+For about four hundred and
+twenty-five dollars of extra interest,
+
+11
+00:00:30,040 --> 00:00:34,260
+the "wrong" strategy got about a quarter
+more people all the way to debt-free.
+
+12
+00:00:34,680 --> 00:00:38,580
+Let's put both strategies head to head
+on the exact same real-world mess:
+
+13
+00:00:38,600 --> 00:00:42,320
+twenty-four thousand dollars
+spread across four balances.
+
+14
+00:00:43,060 --> 00:00:45,873
+A small twelve-hundred-dollar
+card at seventeen percent.
+
+15
+00:00:46,060 --> 00:00:55,440
+A thirty-eight-hundred-dollar card
+
+16
+00:00:55,460 --> 00:00:55,760
+at twenty-one percent.
+
+17
+00:00:55,760 --> 00:00:56,076
+A seventy-five-hundred-dollar
+card at twenty-four percent.
+
+18
+00:00:56,096 --> 00:00:57,020
+And an eleven-thousand-five-hundred-dollar
+loan at nineteen percent.
+
+19
+00:00:57,040 --> 00:01:01,160
+Every month, our borrower puts eight
+hundred and fifty dollars toward wiping
+
+20
+00:01:01,180 --> 00:01:01,820
+them out.
+
+21
+00:01:02,400 --> 00:01:04,280
+Strategy one is the debt avalanche:
+
+22
+00:01:05,020 --> 00:01:08,553
+pay minimums on everything, and throw
+every extra dollar at the twenty-four
+
+23
+00:01:08,573 --> 00:01:09,960
+percent card first.
+
+24
+00:01:10,540 --> 00:01:12,480
+Strategy two is the debt snowball:
+
+25
+00:01:13,360 --> 00:01:15,840
+ignore the interest rates
+completely, and attack the tiny
+
+26
+00:01:15,860 --> 00:01:17,660
+twelve-hundred-dollar balance first.
+
+27
+00:01:18,340 --> 00:01:21,360
+On a pure spreadsheet, with
+a robot who never gets tired,
+
+28
+00:01:21,600 --> 00:01:24,300
+how much does the "smart"
+avalanche actually save?
+
+29
+00:01:25,740 --> 00:01:29,260
+Both strategies finish in the
+exact same thirty-nine months.
+
+30
+00:01:29,580 --> 00:01:33,100
+Avalanche pays about eight thousand
+seven hundred dollars in interest.
+
+31
+00:01:33,600 --> 00:01:36,164
+Snowball pays about nine
+thousand and ninety.
+
+32
+00:01:36,340 --> 00:01:39,673
+A total difference of about four
+hundred and twenty-five dollars—
+
+33
+00:01:39,840 --> 00:01:41,420
+roughly eleven bucks a month.
+
+34
+00:01:42,220 --> 00:01:45,420
+Now add one thing spreadsheets
+leave out: a human brain.
+
+35
+00:01:46,020 --> 00:01:49,920
+Under avalanche, you hammer away for
+eighteen straight months before a single
+
+36
+00:01:49,940 --> 00:01:51,180
+account hits zero.
+
+37
+00:01:51,760 --> 00:01:54,780
+Under snowball, your first
+card is dead in four months.
+
+38
+00:01:55,100 --> 00:01:59,080
+When we ran twenty thousand borrowers
+with realistic early-year burnout built
+
+39
+00:01:59,100 --> 00:02:02,600
+in, avalanche finished only
+forty-eight percent of the time.
+
+40
+00:02:02,960 --> 00:02:05,480
+Snowball finished sixty
+percent of the time.
+
+41
+00:02:06,020 --> 00:02:10,220
+Here are the seven psychological reasons
+a "dumb" plan you finish crushes a
+
+42
+00:02:10,240 --> 00:02:11,600
+"perfect" plan you quit.
+
+43
+00:02:12,000 --> 00:02:14,580
+Picture yourself eight
+months into paying off debt.
+
+44
+00:02:15,100 --> 00:02:17,820
+You've said no to restaurants,
+skipped a weekend trip,
+
+45
+00:02:18,020 --> 00:02:21,140
+and sent eight hundred and fifty
+dollars a month like clockwork.
+
+46
+00:02:21,700 --> 00:02:25,540
+Under the avalanche, you open your
+banking app—and you are still staring at
+
+47
+00:02:25,560 --> 00:02:27,460
+the exact same four open bills.
+
+48
+00:02:28,040 --> 00:02:30,500
+Your brain looks at eight months
+of sacrifice and whispers,
+
+49
+00:02:30,780 --> 00:02:32,120
+"This isn't even working."
+
+50
+00:02:32,880 --> 00:02:36,720
+Under the snowball, by month eight you've
+already wiped out your first card in
+
+51
+00:02:36,740 --> 00:02:41,020
+month four, closed the tab, and watched
+your second balance shrinking fast.
+
+52
+00:02:41,680 --> 00:02:44,980
+You have visible proof that your
+sacrifice is actually doing something.
+
+53
+00:02:45,300 --> 00:02:48,900
+The biggest enemy of paying off debt
+isn't a three-percent interest gap.
+
+54
+00:02:48,920 --> 00:02:52,380
+It's quitting in month nine because
+nothing looks different yet.
+
+55
+00:02:52,900 --> 00:02:56,460
+This isn't just a theory from our
+simulation—researchers tested it on
+
+56
+00:02:56,480 --> 00:03:00,260
+thousands of actual people
+buried in real credit-card debt.
+
+57
+00:03:00,720 --> 00:03:05,120
+In two thousand twelve, researchers
+David Gal and Blake McShane analyzed real
+
+58
+00:03:05,140 --> 00:03:07,140
+accounts from a debt-settlement company.
+
+59
+00:03:07,560 --> 00:03:11,440
+They found that people who focused on
+closing out individual small accounts
+
+60
+00:03:11,460 --> 00:03:15,320
+were significantly more likely to
+eliminate their entire debt balance—
+
+61
+00:03:15,760 --> 00:03:18,900
+even when account sizes and
+interest rates were controlled for.
+
+62
+00:03:19,440 --> 00:03:21,340
+Four years later, another team of
+
+63
+00:03:21,360 --> 00:03:23,540
+behavioral researchers
+tested this again in
+
+64
+00:03:23,560 --> 00:03:26,680
+controlled experiments and
+found a closely related driver:
+
+65
+00:03:27,220 --> 00:03:30,960
+putting your payments on one account
+at a time makes progress feel real,
+
+66
+00:03:31,320 --> 00:03:33,040
+and that feeling keeps people going.
+
+67
+00:03:33,760 --> 00:03:36,740
+It echoes what psychologists
+call the goal-gradient effect.
+
+68
+00:03:37,420 --> 00:03:41,380
+The closer a finish line looks, the
+harder your brain pushes to cross it.
+
+69
+00:03:41,840 --> 00:03:44,720
+Paying ten percent off a
+giant balance feels invisible.
+
+70
+00:03:45,120 --> 00:03:47,860
+Paying a hundred percent off a
+small balance feels electric.
+
+71
+00:03:48,480 --> 00:03:51,820
+Think about the mental story most
+people carry when they're in debt:
+
+72
+00:03:52,240 --> 00:03:53,300
+"I'm just bad with money.
+
+73
+00:03:53,580 --> 00:03:54,860
+I'm always going to owe somebody."
+
+74
+00:03:55,420 --> 00:03:58,720
+Every month you make a payment
+and still see four open accounts,
+
+75
+00:03:59,120 --> 00:04:00,680
+that old story stays in charge.
+
+76
+00:04:01,380 --> 00:04:04,040
+The afternoon you hit zero
+on your very first card—
+
+77
+00:04:04,260 --> 00:04:07,660
+even a tiny twelve-hundred-dollar
+one—something subtle shifts.
+
+78
+00:04:07,920 --> 00:04:11,560
+For the first time in years, you have
+proof that you're someone who finishes
+
+79
+00:04:11,580 --> 00:04:12,560
+what they start.
+
+80
+00:04:13,120 --> 00:04:17,120
+That's why early quit risk drops
+dramatically once you close your first two
+
+81
+00:04:17,140 --> 00:04:17,680
+accounts.
+
+82
+00:04:18,200 --> 00:04:21,600
+You aren't relying on raw willpower
+anymore—you're protecting a winning
+
+83
+00:04:21,620 --> 00:04:22,180
+streak.
+
+84
+00:04:22,820 --> 00:04:26,300
+There's a hidden practical perk to
+killing small debts first that almost
+
+85
+00:04:26,320 --> 00:04:28,980
+nobody mentions: monthly breathing room.
+
+86
+00:04:29,460 --> 00:04:33,000
+Every time you wipe out a small card,
+its minimum monthly payment disappears
+
+87
+00:04:33,020 --> 00:04:33,880
+forever.
+
+88
+00:04:34,260 --> 00:04:38,220
+That cash stays in your pocket if an
+unexpected car repair or medical bill
+
+89
+00:04:38,240 --> 00:04:39,550
+pops up mid-year.
+
+90
+00:04:39,880 --> 00:04:42,480
+Under the avalanche, because
+you're chipping away at a huge
+
+91
+00:04:42,500 --> 00:04:45,220
+seventy-five-hundred-dollar
+balance for eighteen months,
+
+92
+00:04:45,700 --> 00:04:49,540
+all four minimum payments stay locked
+on your budget for a year and a half.
+
+93
+00:04:49,960 --> 00:04:52,800
+One bad month can knock the
+whole plan off the rails.
+
+94
+00:04:53,360 --> 00:04:56,060
+Snowball lowers your monthly
+survival floor early—
+
+95
+00:04:56,360 --> 00:04:59,980
+so a random Tuesday emergency doesn't
+force you right back onto the credit
+
+96
+00:05:00,000 --> 00:05:00,480
+cards.
+
+97
+00:05:00,990 --> 00:05:04,740
+Now, to be completely honest:
+is snowball always better?
+
+98
+00:05:05,140 --> 00:05:08,700
+No—and you should know the exact
+line where math beats psychology.
+
+99
+00:05:09,220 --> 00:05:11,820
+In our example, the interest
+rates sat close together—
+
+100
+00:05:11,940 --> 00:05:14,540
+between seventeen and
+twenty-four percent—so
+
+101
+00:05:14,560 --> 00:05:16,040
+the extra interest cost was only
+
+102
+00:05:16,060 --> 00:05:18,137
+about four hundred and
+twenty-five dollars.
+
+103
+00:05:18,280 --> 00:05:19,800
+But imagine you have a tiny
+
+104
+00:05:19,820 --> 00:05:22,680
+five-thousand-dollar student
+loan at four percent,
+
+105
+00:05:22,840 --> 00:05:26,140
+next to a ten-thousand-dollar payday
+or credit card loan at thirty-five
+
+106
+00:05:26,160 --> 00:05:27,000
+percent.
+
+107
+00:05:27,400 --> 00:05:30,560
+When the rate gap is twenty or
+thirty percentage points wide,
+
+108
+00:05:30,600 --> 00:05:32,800
+ignoring the monster
+rate can cost thousands.
+
+109
+00:05:33,560 --> 00:05:37,540
+Use the hybrid rule: if one toxic debt
+has an interest rate double everything
+
+110
+00:05:37,560 --> 00:05:39,640
+else, kill that monster first.
+
+111
+00:05:39,960 --> 00:05:42,540
+Otherwise, when your rates are
+all in the same neighborhood,
+
+112
+00:05:42,880 --> 00:05:45,980
+take the fast psychological
+win every single time.
+
+113
+00:05:46,440 --> 00:05:48,280
+Watch out for the celebration trap.
+
+114
+00:05:48,640 --> 00:05:51,340
+Plenty of people wipe out their
+first small card in month four—
+
+115
+00:05:51,360 --> 00:05:55,200
+and immediately reward themselves by
+loosening their budget the next month.
+
+116
+00:05:55,320 --> 00:05:59,000
+The entire magic of the snowball
+depends on one strict rule:
+
+117
+00:05:59,300 --> 00:06:03,080
+the moment card one dies, its old
+minimum payment rolls straight onto card
+
+118
+00:06:03,100 --> 00:06:03,640
+two.
+
+119
+00:06:04,140 --> 00:06:06,520
+Your total monthly payment stays locked
+at eight hundred and fifty dollars
+
+120
+00:06:06,540 --> 00:06:09,570
+from month one to month thirty-nine.
+
+121
+00:06:09,940 --> 00:06:12,980
+If you spend that freed-up cash
+instead of rolling it forward,
+
+122
+00:06:13,240 --> 00:06:16,920
+the snowball stops growing—and your
+thirty-nine-month payoff stretches past
+
+123
+00:06:16,940 --> 00:06:18,400
+four painful years.
+
+124
+00:06:19,060 --> 00:06:22,920
+Automate the exact same total payment
+every month so you never have to debate
+
+125
+00:06:22,940 --> 00:06:24,640
+what to do with the freed-up minimum.
+
+126
+00:06:25,160 --> 00:06:28,900
+Notice how much energy debt steals
+just from having to think about it—
+
+127
+00:06:28,960 --> 00:06:32,200
+logging into four portals,
+juggling four due dates,
+
+128
+00:06:32,220 --> 00:06:34,500
+deciding how much extra
+to send this Friday.
+
+129
+00:06:35,160 --> 00:06:38,200
+Decision fatigue is silent
+rocket fuel for quitting.
+
+130
+00:06:38,680 --> 00:06:42,080
+Every manual transfer is another
+chance for your brain to say,
+
+131
+00:06:42,340 --> 00:06:44,120
+"Maybe just pay the minimum this month."
+
+132
+00:06:44,540 --> 00:06:48,600
+Put every card on automatic minimum
+payment, and set one automatic extra
+
+133
+00:06:48,620 --> 00:06:51,880
+transfer onto your target
+card the day after payday.
+
+134
+00:06:52,420 --> 00:06:56,220
+Make progress happen by default,
+and make quitting require effort.
+
+135
+00:06:56,760 --> 00:07:00,200
+Personal finance isn't a math
+exam—it's a behavior game.
+
+136
+00:07:00,680 --> 00:07:04,704
+In our twenty thousand runs, the
+"imperfect" snowball cost only about four
+
+137
+00:07:04,724 --> 00:07:07,800
+hundred and twenty-five extra
+dollars over three years,
+
+138
+00:07:08,020 --> 00:07:11,340
+yet carried about a quarter more
+borrowers all the way to zero debt.
+
+139
+00:07:11,920 --> 00:07:13,640
+Give yourself a fast first win.
+
+140
+00:07:14,000 --> 00:07:16,720
+Roll every freed-up payment
+straight into the next balance.
+
+141
+00:07:17,120 --> 00:07:18,000
+Automate the transfers.
+
+142
+00:07:18,560 --> 00:07:22,440
+And only override the snowball if one
+toxic rate is dramatically higher than
+
+143
+00:07:22,460 --> 00:07:22,920
+the rest.
+
+144
+00:07:24,160 --> 00:07:27,200
+If you've tried to pay off debt
+before and burned out halfway through,
+
+145
+00:07:27,460 --> 00:07:28,240
+you weren't weak.
+
+146
+00:07:28,800 --> 00:07:32,200
+You were just using a spreadsheet
+strategy designed for a robot instead of a
+
+147
+00:07:32,220 --> 00:07:32,920
+human being.
+
+148
+00:07:33,560 --> 00:07:37,760
+Shrink the first finish line, cross
+it fast, and let momentum do the rest.
+
+149
+00:07:38,460 --> 00:07:41,840
+If this video brought you value, hit
+like and share it with someone who might
+
+150
+00:07:41,860 --> 00:07:42,400
+need it.
+
+151
+00:07:42,860 --> 00:07:46,560
+Maybe a friend staring at four open
+bills feeling like they'll never get out.
+
+152
+00:07:46,920 --> 00:07:50,220
+Maybe someone who tried a strict payoff
+spreadsheet and burned out halfway
+
+153
+00:07:50,240 --> 00:07:50,900
+through.
+
+154
+00:07:51,460 --> 00:07:54,580
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+155
+00:07:54,600 --> 00:07:55,600
+someone see it.
+
+156
+00:07:56,160 --> 00:07:58,380
+Thank you for staying with
+me until the very end.
+
+157
+00:07:58,720 --> 00:08:01,780
+Drop a comment below with the money
+myth you want us to test next,
+
+158
+00:08:02,040 --> 00:08:05,660
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+159
+00:08:05,680 --> 00:08:07,620
+into the hidden psychology of money.
+
+160
+00:08:08,140 --> 00:08:09,660
+Goodbye, and see you next time.

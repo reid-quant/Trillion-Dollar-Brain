@@ -1,0 +1,754 @@
+1
+00:00:00,000 --> 00:00:00,960
+You've seen the screenshot.
+
+2
+00:00:01,400 --> 00:00:05,900
+Someone turns five thousand dollars into
+a quarter million on a meme coin or a
+
+3
+00:00:05,920 --> 00:00:07,100
+risky options trade.
+
+4
+00:00:07,520 --> 00:00:11,360
+Your brain immediately starts doing
+the math—what if you just caught one of
+
+5
+00:00:11,380 --> 00:00:11,760
+those?
+
+6
+00:00:12,600 --> 00:00:16,100
+Now ask yourself why nobody ever
+posts the other nine screenshots.
+
+7
+00:00:16,840 --> 00:00:21,800
+We simulated twenty thousand retail
+traders chasing big wins over ten years.
+
+8
+00:00:22,380 --> 00:00:24,840
+About three out of four didn't
+just lose to the market.
+
+9
+00:00:25,100 --> 00:00:27,280
+They ended up with less
+money than they put in.
+
+10
+00:00:27,620 --> 00:00:32,600
+Every year, millions of smart, analytical
+people open a trading app and get
+
+11
+00:00:32,620 --> 00:00:33,960
+quietly wiped out.
+
+12
+00:00:34,260 --> 00:00:37,760
+Not because they're bad at charts—because
+the app is playing directly against
+
+13
+00:00:37,780 --> 00:00:39,920
+the oldest wiring in the human brain.
+
+14
+00:00:40,340 --> 00:00:44,167
+To see what actually happens over a
+full decade, we ran twenty thousand
+
+15
+00:00:44,280 --> 00:00:45,320
+simulated accounts.
+
+16
+00:00:45,900 --> 00:00:47,500
+Every single person started with
+
+17
+00:00:47,520 --> 00:00:49,780
+twenty-five thousand
+dollars and added four
+
+18
+00:00:49,800 --> 00:00:53,600
+hundred dollars a month—seventy-three
+thousand dollars of their own
+
+19
+00:00:53,620 --> 00:00:54,760
+hard-earned money.
+
+20
+00:00:55,030 --> 00:00:59,160
+In lane one, a boring index investor
+bought the whole market and closed the
+
+21
+00:00:59,180 --> 00:00:59,600
+app.
+
+22
+00:01:00,020 --> 00:01:03,620
+In lane two, an active trader
+chased high-volatility bets,
+
+23
+00:01:03,880 --> 00:01:06,460
+paying real fees and
+absorbing real swings.
+
+24
+00:01:07,100 --> 00:01:11,357
+Ten years later, the boring investor
+sat on a median of about a hundred and
+
+25
+00:01:11,377 --> 00:01:12,554
+twenty-four thousand dollars.
+
+26
+00:01:12,680 --> 00:01:13,640
+The active trader?
+
+27
+00:01:14,160 --> 00:01:15,653
+About twenty-nine thousand.
+
+28
+00:01:16,080 --> 00:01:19,180
+About seventy-seven percent
+of active traders lost money.
+
+29
+00:01:19,580 --> 00:01:22,000
+Only thirteen percent
+beat the boring index.
+
+30
+00:01:22,200 --> 00:01:26,880
+Yet about six percent did hit a massive
+moonshot—doubling the index or more.
+
+31
+00:01:27,440 --> 00:01:29,760
+And that tiny six percent
+is the whole trap.
+
+32
+00:01:30,260 --> 00:01:33,653
+Because your social feed is built
+exclusively out of those six percent,
+
+33
+00:01:33,720 --> 00:01:37,480
+while the other ninety-four
+percent quietly delete the app.
+
+34
+00:01:38,000 --> 00:01:41,680
+Here are the seven psychological
+traps built into every trading screen—
+
+35
+00:01:41,940 --> 00:01:46,020
+and in chapter six, we'll show the
+simple ninety-ten rule that lets you
+
+36
+00:01:46,040 --> 00:01:48,220
+scratch the itch without
+wrecking your future.
+
+37
+00:01:48,620 --> 00:01:52,420
+Think about why checking a stock
+chart feels completely different from
+
+38
+00:01:52,440 --> 00:01:53,740
+checking a savings account.
+
+39
+00:01:54,260 --> 00:01:56,420
+A savings account moves like paint drying.
+
+40
+00:01:56,980 --> 00:02:02,300
+A volatile coin moves every single
+second—flashing bright green,
+
+41
+00:02:02,540 --> 00:02:04,180
+then red, then green again.
+
+42
+00:02:04,840 --> 00:02:07,540
+In the nineteen fifties,
+psychologist B. F.
+
+43
+00:02:07,660 --> 00:02:09,960
+Skinner discovered something
+strange about rewards.
+
+44
+00:02:10,540 --> 00:02:13,180
+If a pigeon gets food every
+time it pecks a button,
+
+45
+00:02:13,600 --> 00:02:15,240
+it pecks calmly when it's hungry.
+
+46
+00:02:15,520 --> 00:02:19,580
+If it gets food randomly, it pecks
+nonstop until it's exhausted.
+
+47
+00:02:20,360 --> 00:02:23,560
+Variable rewards trigger more
+dopamine than guaranteed ones.
+
+48
+00:02:24,040 --> 00:02:27,960
+Modern trading apps—with confetti
+animations, instant price ticks,
+
+49
+00:02:28,060 --> 00:02:32,740
+and flashing green candles—run on the
+exact same schedule as a Las Vegas slot
+
+50
+00:02:32,760 --> 00:02:33,300
+machine.
+
+51
+00:02:33,980 --> 00:02:35,440
+You think you're checking your portfolio.
+
+52
+00:02:35,980 --> 00:02:38,200
+Half the time, your brain
+is just pulling the lever.
+
+53
+00:02:38,760 --> 00:02:43,150
+Turn off price push-notifications
+today—nobody ever made a better long-term
+
+54
+00:02:43,220 --> 00:02:45,960
+decision because their phone
+buzzed at two in the afternoon.
+
+55
+00:02:46,500 --> 00:02:50,095
+Have you ever watched a coin you almost
+bought shoot up three hundred percent?
+
+56
+00:02:50,120 --> 00:02:53,000
+Or sold an option an
+hour before it doubled?
+
+57
+00:02:53,560 --> 00:02:56,700
+That burning regret feels way
+sharper than a normal loss.
+
+58
+00:02:57,620 --> 00:02:59,660
+Neuroscientists call it
+the near-miss effect.
+
+59
+00:03:00,020 --> 00:03:02,840
+When gamblers come within
+one symbol of a jackpot,
+
+60
+00:03:02,960 --> 00:03:07,100
+brain scans show many of the same reward
+areas lighting up as an actual win—
+
+61
+00:03:07,520 --> 00:03:08,960
+and it makes them want to keep playing.
+
+62
+00:03:09,300 --> 00:03:12,380
+In trading, near-misses trick
+your brain into thinking,
+
+63
+00:03:12,840 --> 00:03:14,880
+"I'm getting closer—I almost had it."
+
+64
+00:03:15,320 --> 00:03:16,380
+You weren't getting closer.
+
+65
+00:03:16,740 --> 00:03:18,720
+You just got lucky enough to stay hooked.
+
+66
+00:03:19,220 --> 00:03:23,740
+Whenever you catch yourself saying "I
+almost nailed that trade," close the app
+
+67
+00:03:23,760 --> 00:03:24,500
+for the day.
+
+68
+00:03:25,020 --> 00:03:29,120
+A near-miss isn't proof of skill—it's
+the exact moment people double their
+
+69
+00:03:29,140 --> 00:03:30,640
+bet size and blow up.
+
+70
+00:03:31,040 --> 00:03:35,260
+In almost every other part of life,
+working harder produces better results.
+
+71
+00:03:35,800 --> 00:03:37,940
+Practice more basketball, shoot better.
+
+72
+00:03:38,220 --> 00:03:40,520
+Study more hours, score higher.
+
+73
+00:03:40,940 --> 00:03:44,580
+So your brain naturally assumes that
+checking charts every day beats doing
+
+74
+00:03:44,600 --> 00:03:45,200
+nothing.
+
+75
+00:03:45,700 --> 00:03:48,180
+In finance, the exact opposite happens.
+
+76
+00:03:48,360 --> 00:03:52,980
+Back in two thousand, economists Brad
+Barber and Terrance Odean analyzed over
+
+77
+00:03:53,000 --> 00:03:55,560
+sixty-six thousand real
+brokerage accounts.
+
+78
+00:03:56,060 --> 00:03:59,360
+The households that traded the most
+earned roughly six and a half percentage
+
+79
+00:03:59,380 --> 00:04:02,280
+points less per year
+than the overall market.
+
+80
+00:04:02,480 --> 00:04:06,380
+Not slightly less—a devastating
+gap, driven by fees,
+
+81
+00:04:06,670 --> 00:04:08,800
+bad timing, and overconfidence.
+
+82
+00:04:09,420 --> 00:04:12,540
+And a later study of Brazilian day
+traders found that over ninety-seven
+
+83
+00:04:12,560 --> 00:04:17,140
+percent of people who traded for more
+than three hundred days lost money.
+
+84
+00:04:17,580 --> 00:04:20,380
+Only about one percent earned
+more than minimum wage.
+
+85
+00:04:20,820 --> 00:04:24,280
+Activity feels like control, even
+while it's draining your account.
+
+86
+00:04:24,760 --> 00:04:28,700
+Watch what happens when you hold two
+investments: one is up forty percent,
+
+87
+00:04:28,760 --> 00:04:30,680
+and the other is down forty percent.
+
+88
+00:04:30,760 --> 00:04:33,120
+Which one are you tempted to sell first?
+
+89
+00:04:33,620 --> 00:04:36,900
+Most people immediately sell the
+winner to "lock in the profit"—
+
+90
+00:04:36,920 --> 00:04:40,620
+and stubbornly hold the loser,
+praying it gets back to even.
+
+91
+00:04:41,240 --> 00:04:43,740
+Economists call this
+the disposition effect.
+
+92
+00:04:44,240 --> 00:04:47,080
+Selling a winner feels great
+because it proves you were smart.
+
+93
+00:04:47,560 --> 00:04:51,180
+Selling a loser hurts twice as much
+because it forces you to admit you were
+
+94
+00:04:51,200 --> 00:04:51,660
+wrong.
+
+95
+00:04:52,200 --> 00:04:56,440
+That single instinct flips the
+entire math of investing upside down:
+
+96
+00:04:56,820 --> 00:05:00,640
+you cut your best flowers early and
+spend years watering your weeds.
+
+97
+00:05:01,040 --> 00:05:04,620
+Never decide whether to hold something
+based on what you paid for it—
+
+98
+00:05:04,960 --> 00:05:07,220
+ask only whether you'd buy it fresh today.
+
+99
+00:05:07,700 --> 00:05:10,440
+Remember how easy trading
+felt during a booming market?
+
+100
+00:05:10,860 --> 00:05:13,160
+Everything you clicked
+turned green by Friday.
+
+101
+00:05:13,600 --> 00:05:16,500
+Within two weeks, you started
+thinking you had a knack for this.
+
+102
+00:05:17,080 --> 00:05:21,020
+Psychologists call it self-attribution
+bias: when a trade wins,
+
+103
+00:05:21,260 --> 00:05:23,040
+our brains credit our brilliant research.
+
+104
+00:05:23,500 --> 00:05:28,040
+When it crashes, we blame manipulation,
+bad luck, or the Federal Reserve.
+
+105
+00:05:28,640 --> 00:05:32,280
+That's why early wins are actually the
+most dangerous thing that can happen to
+
+106
+00:05:32,300 --> 00:05:32,940
+a new trader.
+
+107
+00:05:33,500 --> 00:05:37,340
+A lucky first month convinces you to
+scale up from five hundred dollars to
+
+108
+00:05:37,360 --> 00:05:40,500
+twenty-five thousand—right
+before the tide turns.
+
+109
+00:05:41,180 --> 00:05:43,780
+If your strategy only works
+when everything is going up,
+
+110
+00:05:44,000 --> 00:05:45,040
+you don't have an edge.
+
+111
+00:05:45,420 --> 00:05:46,580
+You just have a tailwind.
+
+112
+00:05:47,180 --> 00:05:50,780
+So what if you genuinely enjoy
+following markets, picking a few stocks,
+
+113
+00:05:50,800 --> 00:05:52,260
+or owning a little crypto?
+
+114
+00:05:52,980 --> 00:05:56,680
+Telling yourself "never touch it
+again" usually backfires the next time
+
+115
+00:05:56,700 --> 00:05:57,760
+something goes viral.
+
+116
+00:05:58,160 --> 00:06:02,180
+So we tested a third lane in our
+simulation: the ninety-ten firewall.
+
+117
+00:06:02,200 --> 00:06:05,980
+Ninety percent of every dollar
+goes automatically into boring,
+
+118
+00:06:06,000 --> 00:06:07,760
+low-cost index funds.
+
+119
+00:06:08,340 --> 00:06:11,540
+The remaining ten percent sits
+in a strict "fun money" account—
+
+120
+00:06:12,000 --> 00:06:14,680
+and you are never allowed
+to top it up if it blows up.
+
+121
+00:06:15,160 --> 00:06:19,771
+After ten years, that ninety-ten investor
+finished with a median of about a
+
+122
+00:06:19,791 --> 00:06:23,460
+hundred and eighteen thousand
+dollars—nearly identical to the pure index
+
+123
+00:06:23,480 --> 00:06:27,440
+investor, and about four times
+richer than the full-time speculator.
+
+124
+00:06:27,880 --> 00:06:30,480
+Put a steel wall between your
+future and your curiosity.
+
+125
+00:06:31,100 --> 00:06:34,760
+Play with ten percent if you want the
+thrill—and never let a fun bet touch
+
+126
+00:06:34,780 --> 00:06:36,720
+the ninety percent that buys your freedom.
+
+127
+00:06:37,200 --> 00:06:41,940
+If boring index investing works so
+reliably, why do so few people actually
+
+128
+00:06:41,960 --> 00:06:43,040
+stick with it?
+
+129
+00:06:43,580 --> 00:06:46,900
+Because boring investing gives you
+zero stories to tell at dinner.
+
+130
+00:06:47,260 --> 00:06:50,580
+Nobody leans in when you say you
+automated four hundred dollars into a
+
+131
+00:06:50,600 --> 00:06:51,540
+total-market fund.
+
+132
+00:06:52,140 --> 00:06:55,445
+Yet in our twenty thousand runs,
+that boring account turned seventy-three
+
+133
+00:06:55,465 --> 00:06:59,127
+thousand dollars into roughly a
+hundred and twenty-four thousand—
+
+134
+00:06:59,260 --> 00:07:03,210
+quietly, with zero sleepless
+nights and zero chart-staring.
+
+135
+00:07:03,840 --> 00:07:05,860
+Investing isn't supposed to feel exciting.
+
+136
+00:07:06,500 --> 00:07:07,780
+If your portfolio feels like
+
+137
+00:07:07,800 --> 00:07:10,060
+entertainment, you're
+probably paying admission.
+
+138
+00:07:10,580 --> 00:07:13,560
+The deck isn't stacked against
+you because you're unintelligent.
+
+139
+00:07:14,080 --> 00:07:17,280
+It's stacked against you because
+trading apps are engineered to trigger
+
+140
+00:07:17,300 --> 00:07:21,280
+slot-machine dopamine, near-miss
+regret, and overconfidence—
+
+141
+00:07:21,660 --> 00:07:25,200
+all while hiding the seventy-seven
+percent who quietly lose.
+
+142
+00:07:25,680 --> 00:07:26,800
+Turn off price alerts.
+
+143
+00:07:27,080 --> 00:07:28,940
+Respect the data on frequent trading.
+
+144
+00:07:29,220 --> 00:07:32,780
+And if you want to speculate, lock it
+inside a strict ten-percent firewall
+
+145
+00:07:32,800 --> 00:07:35,100
+while ninety percent compounds in peace.
+
+146
+00:07:36,580 --> 00:07:39,580
+If you've ever blown up an
+account chasing a big win,
+
+147
+00:07:39,820 --> 00:07:41,180
+you weren't reckless or broken.
+
+148
+00:07:41,640 --> 00:07:45,500
+You were a normal human brain stepping
+into a casino dressed up like a finance
+
+149
+00:07:45,520 --> 00:07:46,120
+app.
+
+150
+00:07:46,480 --> 00:07:49,360
+Now that you see the levers, you
+don't have to keep pulling them.
+
+151
+00:07:49,940 --> 00:07:53,280
+If this video brought you value, hit
+like and share it with someone who might
+
+152
+00:07:53,300 --> 00:07:53,880
+need it.
+
+153
+00:07:54,200 --> 00:07:57,720
+Maybe a friend who checks charts ten
+times a day trying to win back last
+
+154
+00:07:57,740 --> 00:07:58,620
+month's loss.
+
+155
+00:07:59,060 --> 00:08:02,300
+Maybe someone about to throw their
+savings into the next hyped coin.
+
+156
+00:08:02,840 --> 00:08:06,040
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+157
+00:08:06,060 --> 00:08:07,040
+someone see it.
+
+158
+00:08:07,540 --> 00:08:09,660
+Thank you for staying with
+me until the very end.
+
+159
+00:08:09,980 --> 00:08:13,000
+Drop a comment below with the money
+myth you want us to test next,
+
+160
+00:08:13,020 --> 00:08:16,920
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+161
+00:08:16,940 --> 00:08:18,980
+into the hidden psychology of money.
+
+162
+00:08:19,380 --> 00:08:21,140
+Goodbye, and see you next time.

@@ -1,0 +1,1071 @@
+1
+00:00:00,000 --> 00:00:02,280
+You open an app to buy
+one pair of headphones.
+
+2
+00:00:02,680 --> 00:00:07,560
+The price is crossed out—was two hundred,
+now one forty-nine ninety-nine.
+
+3
+00:00:07,920 --> 00:00:10,000
+The pro version is only thirty bucks more.
+
+4
+00:00:10,420 --> 00:00:13,300
+Toss one tiny item in the
+cart and shipping is free.
+
+5
+00:00:13,660 --> 00:00:15,420
+Split it into four easy payments.
+
+6
+00:00:15,980 --> 00:00:18,820
+And at the final screen,
+a quiet little service fee.
+
+7
+00:00:19,460 --> 00:00:22,840
+You close the app feeling smart,
+like you just beat the system.
+
+8
+00:00:23,260 --> 00:00:24,340
+You didn't.
+
+9
+00:00:24,360 --> 00:00:27,920
+You just walked through five psychological
+pricing traps in under two minutes—
+
+10
+00:00:28,120 --> 00:00:31,460
+and the most expensive one is
+the one you never even notice.
+
+11
+00:00:32,020 --> 00:00:35,760
+Here's a secret every major
+retailer builds its checkout around:
+
+12
+00:00:36,220 --> 00:00:39,880
+your brain has almost no idea
+what anything is actually worth.
+
+13
+00:00:40,280 --> 00:00:44,400
+It only knows how a price looks compared
+to the number sitting next to it.
+
+14
+00:00:44,860 --> 00:00:49,380
+In nineteen eighty-one, two famous
+psychologists asked people if they'd drive
+
+15
+00:00:49,400 --> 00:00:52,460
+twenty minutes across
+town to save five dollars.
+
+16
+00:00:52,680 --> 00:00:55,880
+On a fifteen dollar item,
+almost everyone said yes.
+
+17
+00:00:56,040 --> 00:00:59,820
+On a hundred and twenty-five dollar
+item, almost everyone said no.
+
+18
+00:01:00,120 --> 00:01:01,280
+Same five dollars.
+
+19
+00:01:01,440 --> 00:01:02,920
+Same twenty-minute drive.
+
+20
+00:01:03,380 --> 00:01:04,960
+Only the comparison changed.
+
+21
+00:01:05,600 --> 00:01:08,200
+Control the comparison,
+and you control the wallet.
+
+22
+00:01:08,740 --> 00:01:12,100
+So we built a simulation:
+twenty thousand ordinary shoppers,
+
+23
+00:01:12,180 --> 00:01:15,340
+tracked across thirty years
+of normal everyday purchases.
+
+24
+00:01:16,060 --> 00:01:20,680
+We gave them modest, realistic reactions
+to seven common pricing tricks and
+
+25
+00:01:20,700 --> 00:01:23,860
+counted every extra dollar those
+nudges pulled out of their pockets.
+
+26
+00:01:23,880 --> 00:01:27,620
+It came out to roughly two
+hundred and forty dollars a month.
+
+27
+00:01:27,900 --> 00:01:30,460
+Not a dramatic crisis—just
+background noise.
+
+28
+00:01:30,880 --> 00:01:32,380
+Until you invest it instead.
+
+29
+00:01:33,040 --> 00:01:37,577
+Over thirty years, that quiet background
+noise compounds into about a hundred
+
+30
+00:01:37,597 --> 00:01:39,111
+and seventy thousand dollars.
+
+31
+00:01:39,240 --> 00:01:41,680
+These shoppers didn't
+have a shopping addiction.
+
+32
+00:01:42,120 --> 00:01:43,380
+They just had a human brain.
+
+33
+00:01:44,020 --> 00:01:48,000
+Let's walk through all seven tricks—plus
+one dead-simple countermove for
+
+34
+00:01:48,020 --> 00:01:48,440
+each.
+
+35
+00:01:49,040 --> 00:01:51,880
+And the costliest one
+isn't even a price tag.
+
+36
+00:01:52,220 --> 00:01:55,960
+Trick seven alone drains about forty-five
+thousand dollars from the typical
+
+37
+00:01:55,980 --> 00:01:59,500
+shopper, and it triggers every
+single time you tap your phone.
+
+38
+00:01:59,980 --> 00:02:02,900
+Be honest: when you glance
+at nineteen ninety-nine,
+
+39
+00:02:03,160 --> 00:02:06,360
+what number does your brain
+actually hear? Nineteen.
+
+40
+00:02:07,060 --> 00:02:08,580
+Maybe "nineteen and change."
+
+41
+00:02:08,940 --> 00:02:10,310
+Almost never twenty.
+
+42
+00:02:10,720 --> 00:02:13,860
+That isn't bad math—it's how
+your eyes scan left to right.
+
+43
+00:02:13,980 --> 00:02:16,420
+Psychologists call it
+the left-digit effect.
+
+44
+00:02:16,800 --> 00:02:20,620
+The very first digit sets your emotional
+reaction before the rest of the price
+
+45
+00:02:20,640 --> 00:02:21,540
+even lands.
+
+46
+00:02:22,240 --> 00:02:26,180
+In two thousand three, marketing
+researchers tested this inside a real
+
+47
+00:02:26,200 --> 00:02:30,480
+clothing catalog, printing different
+prices for the exact same item of women's
+
+48
+00:02:30,500 --> 00:02:30,920
+clothing.
+
+49
+00:02:31,700 --> 00:02:36,330
+At forty-nine dollars, it outsold the
+exact same item priced at forty-four.
+
+50
+00:02:36,740 --> 00:02:40,620
+People literally paid more—and bought
+more—just because the price ended in
+
+51
+00:02:40,640 --> 00:02:41,080
+nine.
+
+52
+00:02:41,940 --> 00:02:43,440
+One penny shouldn't move anybody.
+
+53
+00:02:43,780 --> 00:02:46,820
+Yet across thirty years of
+groceries, clothes, and apps,
+
+54
+00:02:47,000 --> 00:02:50,845
+our model puts this single nudge
+at about thirteen thousand dollars.
+
+55
+00:02:51,160 --> 00:02:55,320
+The countermove feels almost too simple:
+round up out loud in your head.
+
+56
+00:02:55,340 --> 00:02:57,415
+Nineteen ninety-nine is twenty.
+
+57
+00:02:57,435 --> 00:02:59,790
+Forty-nine ninety-nine is fifty.
+
+58
+00:03:00,080 --> 00:03:02,600
+Say the real number, and
+the spell breaks instantly.
+
+59
+00:03:03,400 --> 00:03:04,280
+You spot a jacket.
+
+60
+00:03:04,760 --> 00:03:07,490
+Was two hundred and forty
+dollars—now ninety-nine.
+
+61
+00:03:07,820 --> 00:03:11,120
+Suddenly walking away doesn't feel
+like saving ninety-nine dollars.
+
+62
+00:03:11,380 --> 00:03:13,956
+It feels like throwing
+away a hundred and forty.
+
+63
+00:03:14,020 --> 00:03:18,953
+Now ask one blunt question: did anyone
+on earth ever actually pay two hundred
+
+64
+00:03:18,973 --> 00:03:21,000
+and forty dollars for that jacket?
+
+65
+00:03:21,560 --> 00:03:25,420
+That crossed-out number is an anchor,
+and it hijacks your brain even when you
+
+66
+00:03:25,440 --> 00:03:26,200
+know it's fake.
+
+67
+00:03:26,620 --> 00:03:30,420
+In a famous two thousand three study,
+students wrote down the last two digits
+
+68
+00:03:30,440 --> 00:03:33,500
+of their own social security
+number—then bid on wine,
+
+69
+00:03:33,740 --> 00:03:34,940
+chocolates, and a keyboard.
+
+70
+00:03:35,400 --> 00:03:39,000
+Students with high digits bid two to
+three times more than students with low
+
+71
+00:03:39,020 --> 00:03:39,500
+digits.
+
+72
+00:03:39,960 --> 00:03:42,460
+A totally random number
+still moved their wallets.
+
+73
+00:03:42,960 --> 00:03:45,820
+Now picture what happens when a
+store prints an anchor on purpose,
+
+74
+00:03:45,840 --> 00:03:49,240
+in bold red ink, right
+beside the checkout button.
+
+75
+00:03:49,680 --> 00:03:53,280
+In our simulation, fake discounts
+were the second biggest leak of all—
+
+76
+00:03:53,460 --> 00:03:57,020
+costing the typical shopper about
+thirty-two thousand dollars over thirty
+
+77
+00:03:57,040 --> 00:03:57,540
+years.
+
+78
+00:03:58,120 --> 00:04:01,880
+The countermove: literally cover
+the "was" price with your thumb.
+
+79
+00:04:02,220 --> 00:04:06,180
+Ask yourself one question—would I
+buy this right now if no other price
+
+80
+00:04:06,200 --> 00:04:06,800
+existed?
+
+81
+00:04:07,360 --> 00:04:09,220
+If not, you aren't buying the jacket.
+
+82
+00:04:09,600 --> 00:04:10,560
+You're buying the discount.
+
+83
+00:04:11,440 --> 00:04:12,400
+You're ordering coffee.
+
+84
+00:04:12,780 --> 00:04:15,740
+Small is four dollars. Large is six.
+
+85
+00:04:15,980 --> 00:04:17,753
+And medium is five seventy-five.
+
+86
+00:04:18,040 --> 00:04:22,140
+You think, well, for twenty-five cents
+more, I'd be crazy not to get the
+
+87
+00:04:22,160 --> 00:04:22,620
+large.
+
+88
+00:04:23,400 --> 00:04:25,020
+You were never meant to buy the medium.
+
+89
+00:04:25,420 --> 00:04:27,940
+Its only job was to make the
+large feel like a bargain.
+
+90
+00:04:28,680 --> 00:04:32,727
+Researchers call this the decoy
+effect, first documented in nineteen
+
+91
+00:04:32,747 --> 00:04:33,433
+eighty-two.
+
+92
+00:04:33,720 --> 00:04:37,760
+In the classic classroom test, students
+chose between three magazine plans:
+
+93
+00:04:37,780 --> 00:04:42,860
+web-only for fifty-nine dollars,
+print-only for a hundred and twenty-five,
+
+94
+00:04:43,000 --> 00:04:46,125
+or print-plus-web for the
+same hundred and twenty-five.
+
+95
+00:04:46,360 --> 00:04:48,300
+Almost nobody picked print-only.
+
+96
+00:04:48,680 --> 00:04:51,880
+Yet the moment researchers
+deleted print-only from the menu,
+
+97
+00:04:52,220 --> 00:04:55,580
+most students dropped down to the
+cheap fifty-nine dollar web plan.
+
+98
+00:04:56,180 --> 00:04:59,900
+The useless option had been steering
+everyone toward the expensive tier.
+
+99
+00:05:00,460 --> 00:05:04,100
+Once you see this, you'll spot
+it everywhere—phone storage,
+
+100
+00:05:04,240 --> 00:05:06,070
+streaming plans, basic-pro-premium
+
+101
+00:05:06,800 --> 00:05:07,340
+tiers.
+
+102
+00:05:08,100 --> 00:05:11,810
+In our model, decoys and tier traps
+drain about twenty-six thousand dollars
+
+103
+00:05:11,880 --> 00:05:13,300
+over thirty years.
+
+104
+00:05:14,100 --> 00:05:17,700
+The countermove: decide what you actually
+need before you look at the pricing
+
+105
+00:05:17,720 --> 00:05:20,980
+tiers, then grab the cheapest
+plan that does that job.
+
+106
+00:05:21,520 --> 00:05:25,460
+Ignore the option you'd never
+buy—it's a signpost, not a choice.
+
+107
+00:05:26,100 --> 00:05:28,513
+Your online cart sits
+at forty-one dollars.
+
+108
+00:05:28,760 --> 00:05:30,540
+Free shipping kicks in at fifty.
+
+109
+00:05:30,780 --> 00:05:34,380
+So you hunt around for
+something—anything—worth nine bucks.
+
+110
+00:05:34,940 --> 00:05:36,960
+You add it, check out, and feel clever.
+
+111
+00:05:37,400 --> 00:05:39,860
+You just spent nine dollars
+to avoid paying six.
+
+112
+00:05:40,480 --> 00:05:43,520
+The word "free" doesn't register
+in your brain as a small price.
+
+113
+00:05:43,900 --> 00:05:45,640
+It registers as zero risk.
+
+114
+00:05:46,060 --> 00:05:49,760
+In two thousand seven, researchers
+offered people a fancy chocolate truffle
+
+115
+00:05:49,780 --> 00:05:53,000
+for fourteen cents or a
+plain chocolate for one cent.
+
+116
+00:05:53,580 --> 00:05:56,060
+Most chose the truffle—clearly
+the better deal.
+
+117
+00:05:56,560 --> 00:05:59,160
+Then they dropped both
+prices by exactly one cent:
+
+118
+00:05:59,180 --> 00:06:02,640
+thirteen cents for the truffle,
+and free for the plain chocolate.
+
+119
+00:06:03,180 --> 00:06:06,860
+The price gap didn't change by a penny,
+yet most people suddenly grabbed the
+
+120
+00:06:06,880 --> 00:06:07,640
+plain chocolate.
+
+121
+00:06:08,120 --> 00:06:10,340
+Crossing zero flipped the entire brain.
+
+122
+00:06:10,860 --> 00:06:14,780
+On paper, padding carts for free shipping
+is the smallest leak in our model—
+
+123
+00:06:14,880 --> 00:06:17,460
+only about six thousand
+dollars over thirty years.
+
+124
+00:06:17,940 --> 00:06:20,840
+Except "free" is the front
+door to every other trap.
+
+125
+00:06:21,260 --> 00:06:23,500
+Free trials quietly
+roll into subscriptions.
+
+126
+00:06:24,180 --> 00:06:26,360
+Free gifts ride in on full-price orders.
+
+127
+00:06:27,040 --> 00:06:31,080
+The countermove: whenever you see
+"free," calculate what you had to buy to
+
+128
+00:06:31,100 --> 00:06:31,860
+unlock it.
+
+129
+00:06:32,120 --> 00:06:33,900
+Nine times out of ten, paying the
+
+130
+00:06:33,920 --> 00:06:35,880
+six-dollar shipping is
+the smartest move in
+
+131
+00:06:35,900 --> 00:06:36,420
+the cart.
+
+132
+00:06:36,980 --> 00:06:39,173
+You find concert tickets
+for eighty dollars.
+
+133
+00:06:39,360 --> 00:06:42,660
+You pick your seats, type in
+your name, enter your card—
+
+134
+00:06:42,880 --> 00:06:45,800
+and on the very last click,
+out pop the service fee,
+
+135
+00:06:45,880 --> 00:06:48,080
+processing fee, and facility fee.
+
+136
+00:06:48,300 --> 00:06:49,972
+Suddenly it's a hundred and two.
+
+137
+00:06:50,000 --> 00:06:52,920
+You've already invested five minutes,
+so you hit confirm anyway.
+
+138
+00:06:53,940 --> 00:06:57,560
+Economists call it drip pricing:
+hook you with a clean headline number,
+
+139
+00:06:57,740 --> 00:07:00,700
+then drip in the real cost after
+you've already mentally bought it.
+
+140
+00:07:01,140 --> 00:07:04,640
+In a massive twenty twenty-one field
+study on a real ticket platform,
+
+141
+00:07:04,940 --> 00:07:08,187
+millions of shoppers saw the
+true all-in price up front,
+
+142
+00:07:08,240 --> 00:07:10,200
+while millions saw fees only at checkout.
+
+143
+00:07:10,700 --> 00:07:13,400
+The hidden-fee group spent
+roughly twenty-one percent more—
+
+144
+00:07:13,420 --> 00:07:16,920
+and bought more often.
+Same tickets. Same fees.
+
+145
+00:07:17,400 --> 00:07:18,660
+Only the reveal changed.
+
+146
+00:07:19,240 --> 00:07:22,560
+Once you've picked your seats, backing
+out feels like losing something you
+
+147
+00:07:22,580 --> 00:07:23,340
+already owned.
+
+148
+00:07:23,580 --> 00:07:27,640
+In our model, checkout ambushes cost
+about twelve thousand dollars over thirty
+
+149
+00:07:27,660 --> 00:07:31,380
+years—smaller only because they
+hit occasional big purchases.
+
+150
+00:07:31,820 --> 00:07:33,540
+When they hit, they bite hard.
+
+151
+00:07:34,220 --> 00:07:36,920
+The countermove: never
+compare starting prices.
+
+152
+00:07:37,340 --> 00:07:40,440
+Click all the way to the final
+checkout screen on every option before
+
+153
+00:07:40,460 --> 00:07:41,060
+deciding.
+
+154
+00:07:41,380 --> 00:07:44,180
+If a company hides its real
+price until the last second,
+
+155
+00:07:44,320 --> 00:07:45,860
+that tells you who you're dealing with.
+
+156
+00:07:46,320 --> 00:07:50,720
+Quick check: without opening your phone,
+could you name every recurring charge
+
+157
+00:07:50,740 --> 00:07:52,380
+hitting your bank account this month?
+
+158
+00:07:52,840 --> 00:07:53,980
+Almost nobody can.
+
+159
+00:07:54,480 --> 00:07:56,860
+There's always a streaming
+app from one weekend binge,
+
+160
+00:07:57,240 --> 00:08:00,880
+a tool you trialed once, or a gym you
+keep swearing you'll visit Monday.
+
+161
+00:08:01,440 --> 00:08:04,320
+Subscriptions flip human
+laziness into a business model.
+
+162
+00:08:04,620 --> 00:08:06,320
+Normal buying requires action.
+
+163
+00:08:06,780 --> 00:08:08,960
+Subscriptions keep charging
+you for doing nothing.
+
+164
+00:08:09,480 --> 00:08:13,040
+In two thousand six, two economists
+studied thousands of gym members.
+
+165
+00:08:13,420 --> 00:08:16,200
+People on monthly plans paid
+over seventy dollars a month—
+
+166
+00:08:16,400 --> 00:08:19,627
+yet showed up only about four times,
+working out to more than seventeen
+
+167
+00:08:19,647 --> 00:08:23,045
+dollars a visit when a
+single day-pass cost ten.
+
+168
+00:08:23,300 --> 00:08:25,000
+They weren't paying for
+the person they were.
+
+169
+00:08:25,300 --> 00:08:27,800
+They were paying for the person
+they wished they'd become.
+
+170
+00:08:28,300 --> 00:08:30,000
+Counting only the unused subscriptions—
+
+171
+00:08:30,480 --> 00:08:32,220
+roughly twenty-five dollars a month in
+
+172
+00:08:32,240 --> 00:08:36,340
+our model—invested instead, that ghost
+leak becomes about eighteen thousand
+
+173
+00:08:36,360 --> 00:08:38,200
+dollars over thirty years.
+
+174
+00:08:38,740 --> 00:08:43,100
+The countermove: pick one fixed date
+every year, read every recurring charge
+
+175
+00:08:43,120 --> 00:08:47,580
+out loud, and kill anything you wouldn't
+excitedly sign up for again today.
+
+176
+00:08:47,920 --> 00:08:50,920
+Here's the forty-five thousand
+dollar leak we teased at the start.
+
+177
+00:08:51,340 --> 00:08:55,360
+Compare handing a cashier five crisp
+twenty-dollar bills versus double-tapping
+
+178
+00:08:55,460 --> 00:08:56,220
+your phone.
+
+179
+00:08:56,700 --> 00:08:57,860
+Same hundred dollars.
+
+180
+00:08:57,940 --> 00:08:59,460
+Completely different sensation.
+
+181
+00:09:00,000 --> 00:09:03,560
+Psychologists call that sting the
+pain of paying—and it's actually your
+
+182
+00:09:03,580 --> 00:09:04,880
+built-in defense system.
+
+183
+00:09:05,140 --> 00:09:09,360
+Credit cards, one-click checkout, and
+buy-now-pay-later buttons are engineered
+
+184
+00:09:09,380 --> 00:09:10,940
+specifically to numb it.
+
+185
+00:09:11,200 --> 00:09:14,380
+In two thousand one, researchers
+auctioned off basketball tickets.
+
+186
+00:09:14,920 --> 00:09:18,380
+Half the bidders had to pay cash;
+the other half paid by credit card.
+
+187
+00:09:18,760 --> 00:09:22,400
+The credit-card bidders offered
+roughly twice as much. Same tickets.
+
+188
+00:09:22,680 --> 00:09:23,300
+Same game.
+
+189
+00:09:23,740 --> 00:09:24,900
+Only the friction changed.
+
+190
+00:09:25,460 --> 00:09:28,300
+"Four easy payments" pushes
+that numbness even further—
+
+191
+00:09:28,580 --> 00:09:31,060
+turning a two hundred dollar
+jacket into fifty bucks,
+
+192
+00:09:31,240 --> 00:09:33,400
+which feels like dinner
+instead of a big purchase.
+
+193
+00:09:33,920 --> 00:09:38,220
+Inside our simulation, frictionless
+payment was the single costliest trick of
+
+194
+00:09:38,240 --> 00:09:41,800
+all: about forty-five thousand
+dollars over thirty years,
+
+195
+00:09:42,020 --> 00:09:45,000
+because it quietly sits underneath
+every purchase you make.
+
+196
+00:09:45,240 --> 00:09:46,820
+You don't have to cut up your cards.
+
+197
+00:09:47,040 --> 00:09:48,340
+Just put the pause back in.
+
+198
+00:09:48,720 --> 00:09:52,880
+On anything unplanned, wait forty-eight
+hours—and only buy it if you'd
+
+199
+00:09:52,900 --> 00:09:54,700
+comfortably pay the full amount today.
+
+200
+00:09:55,240 --> 00:09:58,340
+If it takes four payments to
+feel affordable, it isn't.
+
+201
+00:09:58,680 --> 00:10:02,980
+Seven quiet nudges: prices ending
+in nine, phantom discounts,
+
+202
+00:10:03,580 --> 00:10:09,060
+decoy tiers, the spell of free,
+last-screen fees, ghost subscriptions,
+
+203
+00:10:09,560 --> 00:10:10,640
+and invisible payments.
+
+204
+00:10:11,140 --> 00:10:12,540
+None of them look like a scam.
+
+205
+00:10:12,780 --> 00:10:15,750
+Together, they cost the typical shopper
+in our model about two hundred and
+
+206
+00:10:15,770 --> 00:10:20,100
+forty dollars a month—roughly a hundred
+and seventy thousand dollars over a
+
+207
+00:10:20,120 --> 00:10:23,870
+career, with about three out of four
+shoppers losing more than a hundred
+
+208
+00:10:23,890 --> 00:10:24,395
+thousand.
+
+209
+00:10:24,500 --> 00:10:27,540
+Then we gave those same shoppers
+just three boring habits:
+
+210
+00:10:28,020 --> 00:10:31,960
+audit recurring charges once a year,
+compare final totals instead of "was"
+
+211
+00:10:31,980 --> 00:10:35,320
+prices, and wait forty-eight
+hours on unplanned buys.
+
+212
+00:10:35,940 --> 00:10:38,640
+Even assuming people only
+stuck to them part of the time,
+
+213
+00:10:38,700 --> 00:10:42,180
+they won back about ninety thousand
+dollars—more than half the leak,
+
+214
+00:10:42,300 --> 00:10:44,740
+without giving up a single
+thing they truly wanted.
+
+215
+00:10:45,360 --> 00:10:48,020
+If you've fallen for all seven,
+welcome to being human.
+
+216
+00:10:48,040 --> 00:10:53,240
+Billion-dollar teams A/B-test these
+screens on millions of people to find the
+
+217
+00:10:53,260 --> 00:10:55,820
+exact millisecond your
+brain stops checking.
+
+218
+00:10:56,240 --> 00:10:59,680
+You don't need superhuman willpower—just
+a two-second pause at the exact
+
+219
+00:10:59,700 --> 00:11:01,920
+moment a price tries to think for you.
+
+220
+00:11:02,320 --> 00:11:05,800
+If this video brought you value, hit
+like and share it with someone who might
+
+221
+00:11:05,820 --> 00:11:06,400
+need it.
+
+222
+00:11:06,680 --> 00:11:10,280
+Maybe someone who always adds one extra
+item just to unlock free shipping.
+
+223
+00:11:10,960 --> 00:11:14,060
+Maybe a friend who wonders where
+their paycheck disappears every month.
+
+224
+00:11:14,560 --> 00:11:17,660
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+225
+00:11:17,680 --> 00:11:18,640
+someone see it.
+
+226
+00:11:19,080 --> 00:11:21,240
+Thank you for staying with
+me until the very end.
+
+227
+00:11:21,660 --> 00:11:24,940
+Drop a comment below with the money
+myth you want us to test next,
+
+228
+00:11:25,220 --> 00:11:28,660
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+229
+00:11:28,680 --> 00:11:30,640
+into the hidden psychology of money.
+
+230
+00:11:31,180 --> 00:11:32,980
+Goodbye, and see you next time.

@@ -1,0 +1,733 @@
+1
+00:00:00,000 --> 00:00:05,110
+You buy a stock, a car, or a business
+idea for fifty thousand dollars.
+
+2
+00:00:05,340 --> 00:00:07,480
+Two years later, it's worth half that.
+
+3
+00:00:07,960 --> 00:00:10,540
+Every rational voice in
+your head says move on.
+
+4
+00:00:10,700 --> 00:00:12,920
+Yet your hand freezes
+over the sell button.
+
+5
+00:00:13,880 --> 00:00:17,860
+You tell yourself one sentence that
+quietly ruins more wealth than almost any
+
+6
+00:00:17,880 --> 00:00:20,640
+other: "I'll just wait
+until it gets back to even."
+
+7
+00:00:21,300 --> 00:00:25,280
+We simulated twenty thousand
+troubled investments over ten years.
+
+8
+00:00:25,700 --> 00:00:29,280
+Waiting to get back to even left
+nearly three out of four people still
+
+9
+00:00:29,300 --> 00:00:31,380
+underwater a full decade later.
+
+10
+00:00:32,040 --> 00:00:36,320
+Why is it so painfully hard to walk away
+from something that's clearly broken—
+
+11
+00:00:36,720 --> 00:00:40,560
+whether it's a sinking stock,
+a money-pit car, or a dead-end job?
+
+12
+00:00:41,120 --> 00:00:45,500
+In nineteen eighty-five, psychologists
+Hal Arkes and Catherine Blumer ran a
+
+13
+00:00:45,520 --> 00:00:46,560
+simple experiment.
+
+14
+00:00:47,000 --> 00:00:51,120
+They told people they had accidentally
+booked two non-refundable ski trips for
+
+15
+00:00:51,140 --> 00:00:54,460
+the exact same weekend:
+a hundred-dollar trip to Michigan,
+
+16
+00:00:54,620 --> 00:00:56,220
+and a fifty-dollar trip to Wisconsin.
+
+17
+00:00:56,880 --> 00:00:59,860
+They were told they'd enjoy
+the fifty-dollar trip way more.
+
+18
+00:01:00,240 --> 00:01:02,640
+Yet more than half of
+people chose the worse trip—
+
+19
+00:01:02,760 --> 00:01:04,840
+just because they'd
+already paid more for it.
+
+20
+00:01:05,020 --> 00:01:06,540
+That money was gone either way.
+
+21
+00:01:06,760 --> 00:01:10,360
+Still, they ruined their own
+weekend trying not to "waste" it.
+
+22
+00:01:10,720 --> 00:01:12,300
+That's the sunk cost fallacy.
+
+23
+00:01:12,800 --> 00:01:16,365
+To see what it costs in real money,
+we ran twenty thousand ten-year
+
+24
+00:01:16,540 --> 00:01:22,260
+simulations starting with fifty
+thousand dollars in a troubled position—
+
+25
+00:01:22,280 --> 00:01:24,780
+where roughly thirty percent genuinely
+recover and seventy percent slowly
+
+26
+00:01:24,800 --> 00:01:25,660
+bleed out.
+
+27
+00:01:26,080 --> 00:01:29,493
+Person one holds on for the whole
+decade, waiting to get back to fifty
+
+28
+00:01:29,513 --> 00:01:30,107
+thousand.
+
+29
+00:01:30,300 --> 00:01:35,000
+Person two follows one cold pre-set
+rule: if it drops twenty-five percent,
+
+30
+00:01:35,160 --> 00:01:39,580
+or is still underwater after two years,
+they sell and move the remaining cash
+
+31
+00:01:39,600 --> 00:01:41,520
+into a diversified market index.
+
+32
+00:01:41,540 --> 00:01:46,130
+Ten years later, the stubborn holder
+sat on a median of about twenty thousand
+
+33
+00:01:46,150 --> 00:01:50,060
+dollars—with roughly seventy percent
+still below where they started.
+
+34
+00:01:50,440 --> 00:01:54,145
+The person who cut their losses finished
+with a median of about seventy-two
+
+35
+00:01:54,165 --> 00:01:58,940
+thousand dollars—roughly fifty thousand
+richer, coming out ahead three times
+
+36
+00:01:58,960 --> 00:01:59,620
+out of four.
+
+37
+00:02:00,500 --> 00:02:02,580
+Walking away didn't lock in a loss.
+
+38
+00:02:02,980 --> 00:02:04,720
+Staying locked in a lost decade.
+
+39
+00:02:05,320 --> 00:02:08,140
+Here are seven reasons your
+brain fights you on the exit—
+
+40
+00:02:08,380 --> 00:02:09,260
+and how to beat it.
+
+41
+00:02:09,660 --> 00:02:12,100
+Notice how personal a
+losing investment feels.
+
+42
+00:02:12,800 --> 00:02:16,340
+You check the price against your purchase
+price, as if the stock owes you an
+
+43
+00:02:16,360 --> 00:02:16,820
+apology.
+
+44
+00:02:17,620 --> 00:02:21,220
+Here's the blunt truth: the
+stock, the house, the company—
+
+45
+00:02:21,600 --> 00:02:25,380
+none of them have any idea what you
+paid or how many years you put in.
+
+46
+00:02:25,880 --> 00:02:28,760
+Your entry price exists
+strictly inside your own memory.
+
+47
+00:02:28,780 --> 00:02:33,300
+Psychologists Daniel Kahneman and Amos
+Tversky showed that humans feel the
+
+48
+00:02:33,320 --> 00:02:37,640
+pain of a loss roughly twice as strongly
+as the pleasure of an equal gain.
+
+49
+00:02:38,160 --> 00:02:41,920
+As long as you don't sell, the
+loss feels "on paper"—reversible.
+
+50
+00:02:42,940 --> 00:02:44,340
+Clicking sell makes the pain official.
+
+51
+00:02:44,360 --> 00:02:48,740
+So we keep a broken asset just
+to postpone a five-second sting—
+
+52
+00:02:49,120 --> 00:02:52,980
+trading a tiny emotional hurt today for
+years of compounding we'll never get
+
+53
+00:02:53,000 --> 00:02:53,420
+back.
+
+54
+00:02:53,840 --> 00:02:56,940
+Imagine you dropped twenty thousand
+dollars in a bad investment—
+
+55
+00:02:57,320 --> 00:03:01,420
+and somehow woke up tomorrow with thirty
+thousand in pure cash sitting in your
+
+56
+00:03:01,440 --> 00:03:01,960
+account.
+
+57
+00:03:02,420 --> 00:03:05,800
+Would you immediately put all thirty
+thousand back into that exact same
+
+58
+00:03:05,820 --> 00:03:06,820
+struggling company?
+
+59
+00:03:07,840 --> 00:03:09,680
+Almost nobody says yes.
+
+60
+00:03:10,220 --> 00:03:14,360
+Yet holding onto it is the exact same
+decision as buying it fresh today.
+
+61
+00:03:14,820 --> 00:03:18,500
+There is zero rule in finance that says
+you have to win your money back in the
+
+62
+00:03:18,520 --> 00:03:19,960
+same place you lost it.
+
+63
+00:03:20,400 --> 00:03:24,460
+That's the cleanest mental reset
+you'll ever use: the fresh-cash test.
+
+64
+00:03:25,060 --> 00:03:28,700
+If you had the cash value in your hand
+right now, would you buy this today?
+
+65
+00:03:29,200 --> 00:03:31,680
+If the answer is no, you
+already know what to do.
+
+66
+00:03:32,060 --> 00:03:35,700
+When people hold a losing position for
+five years waiting for it to bounce
+
+67
+00:03:35,720 --> 00:03:37,780
+back, they think they're being patient.
+
+68
+00:03:38,360 --> 00:03:41,360
+What they forget to count is what that
+money could have been doing the whole
+
+69
+00:03:41,380 --> 00:03:41,900
+time.
+
+70
+00:03:42,420 --> 00:03:46,047
+In our simulation, even when a cutter
+sold at a painful twenty-five percent
+
+71
+00:03:46,220 --> 00:03:50,030
+loss—walking away with thirty-seven
+thousand five hundred dollars—
+
+72
+00:03:50,240 --> 00:03:52,000
+moving that cash into a steady
+
+73
+00:03:52,020 --> 00:03:54,860
+eight-percent index let
+compounding go back to
+
+74
+00:03:54,880 --> 00:03:55,600
+work immediately.
+
+75
+00:03:56,260 --> 00:03:59,840
+That's how they finished at seventy-two
+thousand while the stubborn holder was
+
+76
+00:03:59,860 --> 00:04:00,893
+stuck at twenty thousand.
+
+77
+00:04:00,920 --> 00:04:06,100
+Staying in a dead investment, a dead job,
+or a money-pit car doesn't cost zero
+
+78
+00:04:06,120 --> 00:04:08,040
+just because you aren't
+writing a new check.
+
+79
+00:04:08,560 --> 00:04:12,140
+It costs every better thing your time
+and money could have been compounding
+
+80
+00:04:12,160 --> 00:04:13,160
+into instead.
+
+81
+00:04:13,680 --> 00:04:15,940
+We grow up hearing "winners never quit."
+
+82
+00:04:16,600 --> 00:04:20,000
+That's great advice for learning
+piano or running a marathon.
+
+83
+00:04:20,660 --> 00:04:23,760
+It's terrible advice for
+holding onto a broken strategy.
+
+84
+00:04:24,160 --> 00:04:28,160
+Researchers studying escalation of
+commitment found that the exact people who
+
+85
+00:04:28,180 --> 00:04:32,620
+made the original decision tend to pour
+more money into a failing project than
+
+86
+00:04:32,640 --> 00:04:34,780
+a fresh person stepping
+into the same role.
+
+87
+00:04:35,360 --> 00:04:35,800
+Why?
+
+88
+00:04:36,240 --> 00:04:38,700
+Because quitting feels like
+admitting we were wrong—
+
+89
+00:04:39,120 --> 00:04:42,140
+not just to ourselves, but to
+everyone we told about the investment,
+
+90
+00:04:42,440 --> 00:04:43,960
+the degree, or the job.
+
+91
+00:04:44,520 --> 00:04:47,720
+Real grit isn't refusing to change
+direction when the map is wrong.
+
+92
+00:04:48,080 --> 00:04:50,980
+Real grit is having the humility
+to admit a mistake early,
+
+93
+00:04:51,000 --> 00:04:53,660
+before your ego turns a dent into a wreck.
+
+94
+00:04:54,220 --> 00:04:57,700
+You can spot sunk cost outside
+the stock market in five seconds.
+
+95
+00:04:57,720 --> 00:05:01,420
+Think of the old car that just needed
+a two-thousand-dollar transmission
+
+96
+00:05:01,440 --> 00:05:05,580
+repair last spring—and now needs another
+two-thousand-dollar fix this fall.
+
+97
+00:05:06,020 --> 00:05:09,860
+Your brain immediately whispers,
+"I already put two thousand into it!
+
+98
+00:05:09,940 --> 00:05:12,340
+If I sell it now, all
+that money was wasted!"
+
+99
+00:05:13,020 --> 00:05:16,907
+So you pour another two thousand in,
+trying to rescue the first two thousand—
+
+100
+00:05:17,100 --> 00:05:19,460
+only to face a third
+repair six months later.
+
+101
+00:05:19,940 --> 00:05:23,640
+That first repair is gone whether you
+keep the car or donate it tomorrow.
+
+102
+00:05:23,660 --> 00:05:26,670
+The only question that
+matters is forward-looking:
+
+103
+00:05:27,060 --> 00:05:30,160
+starting today, does the next
+dollar buy more value here,
+
+104
+00:05:30,180 --> 00:05:31,340
+or somewhere else?
+
+105
+00:05:31,800 --> 00:05:34,180
+If your brain always
+panics and rationalizes
+
+106
+00:05:34,200 --> 00:05:35,860
+at the exact moment you need to
+
+107
+00:05:35,880 --> 00:05:37,980
+walk away, how do you stop it?
+
+108
+00:05:38,600 --> 00:05:41,400
+You make the decision before
+you're emotionally attached—
+
+109
+00:05:41,720 --> 00:05:42,820
+while you're still calm.
+
+110
+00:05:43,540 --> 00:05:46,580
+That's why our cutter in the
+simulation didn't rely on gut feelings.
+
+111
+00:05:47,040 --> 00:05:49,640
+Before day one, they wrote
+down two simple triggers:
+
+112
+00:05:49,980 --> 00:05:54,320
+exit if it falls twenty-five percent,
+or exit if it's still underwater after
+
+113
+00:05:54,340 --> 00:05:54,960
+two years.
+
+114
+00:05:56,040 --> 00:05:58,920
+You can use the exact same
+pre-commitment rule for a job,
+
+115
+00:05:59,120 --> 00:06:00,800
+a side project, or an investment.
+
+116
+00:06:01,220 --> 00:06:03,140
+Write down your exit trigger
+on the day you start—
+
+117
+00:06:03,160 --> 00:06:07,240
+when your head is clear—and treat that
+note like a contract with your future
+
+118
+00:06:07,260 --> 00:06:07,840
+self.
+
+119
+00:06:08,200 --> 00:06:11,260
+Now let's face the fear
+that keeps everybody frozen:
+
+120
+00:06:11,660 --> 00:06:14,920
+what if I sell today,
+and tomorrow it skyrockets?
+
+121
+00:06:15,160 --> 00:06:18,700
+Let's be completely honest—in
+our simulation, that did happen.
+
+122
+00:06:18,720 --> 00:06:22,560
+Roughly one time in nine, the
+turnaround actually came through,
+
+123
+00:06:22,740 --> 00:06:24,940
+and the stubborn holder
+ended up ahead of the cutter.
+
+124
+00:06:25,420 --> 00:06:29,220
+And when that happens once, it stings
+so badly that people swear off cutting
+
+125
+00:06:29,240 --> 00:06:30,280
+losses forever.
+
+126
+00:06:30,920 --> 00:06:34,680
+Yet zoom out across all twenty thousand
+paths, and cutting early still won
+
+127
+00:06:34,700 --> 00:06:38,387
+three out of four times—and protected
+you from getting trapped in the seventy
+
+128
+00:06:38,407 --> 00:06:40,000
+percent that never came back.
+
+129
+00:06:40,560 --> 00:06:43,260
+A good decision isn't one
+that works every single time.
+
+130
+00:06:43,420 --> 00:06:46,980
+It's one that puts the odds heavily
+on your side—and saves you from
+
+131
+00:06:47,000 --> 00:06:48,320
+catastrophic dead ends.
+
+132
+00:06:48,820 --> 00:06:52,040
+Staying in something broken
+rarely comes from stupidity.
+
+133
+00:06:52,540 --> 00:06:55,940
+It comes from a brain that feels
+losses twice as deeply as gains,
+
+134
+00:06:56,340 --> 00:07:00,340
+hates wasting past effort, and
+confuses stubbornness with strength.
+
+135
+00:07:00,960 --> 00:07:02,480
+Run the fresh-cash test.
+
+136
+00:07:02,700 --> 00:07:04,060
+Ignore what you paid yesterday.
+
+137
+00:07:04,420 --> 00:07:06,400
+Write down your exit
+rules before you start.
+
+138
+00:07:06,580 --> 00:07:09,920
+And remember: you never have
+to win your money—or your time—
+
+139
+00:07:09,940 --> 00:07:12,100
+back in the same place you lost it.
+
+140
+00:07:13,040 --> 00:07:16,060
+If you've held onto a losing
+stock, a dead-end job,
+
+141
+00:07:16,080 --> 00:07:18,860
+or a bad purchase way
+longer than you should have,
+
+142
+00:07:19,080 --> 00:07:20,220
+forgive yourself today.
+
+143
+00:07:20,620 --> 00:07:22,300
+That past cost is already paid.
+
+144
+00:07:22,720 --> 00:07:25,920
+The only thing you still control
+is where your next decade goes.
+
+145
+00:07:27,320 --> 00:07:30,800
+If this video brought you value, hit
+like and share it with someone who might
+
+146
+00:07:30,820 --> 00:07:31,360
+need it.
+
+147
+00:07:31,580 --> 00:07:35,040
+Maybe a friend who's still holding a
+sinking stock just waiting to get back to
+
+148
+00:07:35,060 --> 00:07:35,420
+even.
+
+149
+00:07:35,880 --> 00:07:39,900
+Maybe someone pouring one more repair
+into a car or a job they outgrew years
+
+150
+00:07:39,920 --> 00:07:40,440
+ago.
+
+151
+00:07:40,780 --> 00:07:44,020
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+152
+00:07:44,040 --> 00:07:45,000
+someone see it.
+
+153
+00:07:45,580 --> 00:07:47,980
+Thank you for staying with
+me until the very end.
+
+154
+00:07:48,300 --> 00:07:51,420
+Drop a comment below with the money
+myth you want us to test next,
+
+155
+00:07:51,600 --> 00:07:55,080
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+156
+00:07:55,100 --> 00:07:57,180
+into the hidden psychology of money.
+
+157
+00:07:57,440 --> 00:07:59,420
+Goodbye, and see you next time.

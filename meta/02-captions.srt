@@ -1,0 +1,980 @@
+1
+00:00:00,000 --> 00:00:02,100
+Lock a number in your head right now.
+
+2
+00:00:02,460 --> 00:00:06,100
+The exact salary where you think
+life would finally feel easy.
+
+3
+00:00:06,780 --> 00:00:08,000
+Now imagine you hit it.
+
+4
+00:00:08,260 --> 00:00:10,300
+For a few months, it actually works.
+
+5
+00:00:10,820 --> 00:00:11,440
+The good coffee.
+
+6
+00:00:11,720 --> 00:00:12,740
+The nicer apartment.
+
+7
+00:00:13,200 --> 00:00:15,920
+Saying yes to dinner without
+opening your banking app first.
+
+8
+00:00:16,720 --> 00:00:20,600
+Then one Sunday night, you're lying
+awake doing the exact same stressed math
+
+9
+00:00:20,620 --> 00:00:22,620
+you did when you made half as much.
+
+10
+00:00:23,220 --> 00:00:26,400
+There really is a salary where
+money stops making you happier.
+
+11
+00:00:26,880 --> 00:00:27,840
+But it isn't one number.
+
+12
+00:00:27,860 --> 00:00:32,540
+It moves—and most people keep pushing
+it further away without realizing it.
+
+13
+00:00:33,140 --> 00:00:37,160
+You've probably heard the famous answer:
+seventy-five thousand dollars a year.
+
+14
+00:00:37,620 --> 00:00:41,500
+That came from a two thousand ten study
+by Daniel Kahneman and a colleague,
+
+15
+00:00:41,860 --> 00:00:45,240
+which found that above that line,
+day-to-day mood stopped rising.
+
+16
+00:00:46,020 --> 00:00:49,900
+Then, in twenty twenty-one, another
+researcher tracked people's moods live
+
+17
+00:00:49,920 --> 00:00:52,620
+through a phone app and
+found the exact opposite.
+
+18
+00:00:53,180 --> 00:00:54,200
+No ceiling at all.
+
+19
+00:00:54,700 --> 00:00:57,280
+More money, more happiness,
+all the way up.
+
+20
+00:00:57,700 --> 00:00:58,960
+Two landmark studies.
+
+21
+00:00:59,380 --> 00:01:00,520
+Two opposite answers.
+
+22
+00:01:00,860 --> 00:01:02,840
+So we put both of them
+inside a simulation.
+
+23
+00:01:02,860 --> 00:01:07,740
+Twenty thousand careers, thirty years
+each—and we ran every single career
+
+24
+00:01:07,760 --> 00:01:08,240
+twice.
+
+25
+00:01:08,940 --> 00:01:11,980
+Same paychecks, same
+markets, same bad luck.
+
+26
+00:01:12,480 --> 00:01:15,960
+Once as an upgrader, who turns
+every raise into a better lifestyle.
+
+27
+00:01:16,580 --> 00:01:20,240
+And once as an anchor, who keeps half
+of every raise and builds a cushion.
+
+28
+00:01:20,700 --> 00:01:25,237
+For the anchor, the happiness curve
+bends hard and goes nearly flat around a
+
+29
+00:01:25,257 --> 00:01:26,943
+hundred and ten thousand dollars.
+
+30
+00:01:27,040 --> 00:01:29,940
+Past that, another ten
+thousand barely registers.
+
+31
+00:01:30,640 --> 00:01:33,520
+For the upgrader, that same
+line keeps sliding away,
+
+32
+00:01:33,840 --> 00:01:36,783
+all the way out to about a
+hundred and seventy thousand.
+
+33
+00:01:36,940 --> 00:01:38,160
+Same exact paychecks.
+
+34
+00:01:38,500 --> 00:01:40,020
+Two completely different ceilings.
+
+35
+00:01:40,660 --> 00:01:43,280
+Because your brain doesn't
+measure how much money you have.
+
+36
+00:01:43,480 --> 00:01:46,360
+It measures what just changed,
+what you're afraid of,
+
+37
+00:01:46,520 --> 00:01:47,780
+and who lives next door.
+
+38
+00:01:48,120 --> 00:01:51,020
+Seven patterns fell out of
+those twenty thousand runs.
+
+39
+00:01:51,820 --> 00:01:55,500
+And pattern four explains why the
+upgrader has to earn twice as much money
+
+40
+00:01:55,520 --> 00:01:57,180
+just to feel as good as the anchor.
+
+41
+00:01:57,540 --> 00:02:01,820
+Picture two people getting the exact
+same ten thousand dollar raise on the
+
+42
+00:02:01,840 --> 00:02:03,020
+exact same Friday.
+
+43
+00:02:03,560 --> 00:02:05,073
+One makes forty thousand.
+
+44
+00:02:05,320 --> 00:02:08,620
+To them, that raise is a car that
+actually starts in winter and a dentist
+
+45
+00:02:08,640 --> 00:02:10,400
+appointment they stopped putting off.
+
+46
+00:02:10,880 --> 00:02:12,695
+The other makes two hundred thousand.
+
+47
+00:02:12,880 --> 00:02:15,260
+To them, it's a slightly
+nicer hotel next summer.
+
+48
+00:02:15,280 --> 00:02:17,405
+Same ten thousand dollars.
+
+49
+00:02:17,580 --> 00:02:18,720
+One changes a life.
+
+50
+00:02:18,900 --> 00:02:20,120
+The other changes a hotel.
+
+51
+00:02:20,880 --> 00:02:24,660
+That twenty twenty-one app study collected
+over a million mood check-ins from
+
+52
+00:02:24,680 --> 00:02:26,780
+more than thirty thousand
+working Americans.
+
+53
+00:02:27,400 --> 00:02:31,300
+Happiness really did keep rising with
+pay—but it rose with every doubling,
+
+54
+00:02:31,460 --> 00:02:32,480
+not every dollar.
+
+55
+00:02:32,840 --> 00:02:36,380
+Going from fifty thousand to a hundred
+thousand felt roughly the same as going
+
+56
+00:02:36,400 --> 00:02:38,420
+from a hundred thousand to two hundred.
+
+57
+00:02:38,540 --> 00:02:40,860
+Our simulation bends the exact same way.
+
+58
+00:02:41,100 --> 00:02:44,200
+For the anchor, once they pass
+about a hundred and ten thousand,
+
+59
+00:02:44,220 --> 00:02:48,100
+another ten thousand dollar raise
+adds less than a tenth of a point on a
+
+60
+00:02:48,120 --> 00:02:49,520
+hundred-point happiness scale.
+
+61
+00:02:49,980 --> 00:02:53,860
+Your brain hears "ten thousand dollars"
+and expects the same rush it felt at
+
+62
+00:02:53,880 --> 00:02:54,640
+twenty-five.
+
+63
+00:02:55,020 --> 00:02:57,760
+Stop thinking in dollars and
+start thinking in doublings.
+
+64
+00:02:58,060 --> 00:03:01,200
+Before you trade your evenings for
+the next bump, ask whether it actually
+
+65
+00:03:01,220 --> 00:03:03,680
+moves your life—or just your hotel.
+
+66
+00:03:04,360 --> 00:03:06,720
+Remember the last time your
+car made a weird noise?
+
+67
+00:03:07,140 --> 00:03:10,100
+If you had cash sitting in the bank,
+it was an annoying afternoon.
+
+68
+00:03:10,120 --> 00:03:13,860
+If you didn't, it was a week
+of knots in your stomach.
+
+69
+00:03:14,340 --> 00:03:18,360
+Inside our simulation, most of the
+happiness money buys comes from one single
+
+70
+00:03:18,380 --> 00:03:21,060
+thing: making that knot disappear.
+
+71
+00:03:21,760 --> 00:03:25,260
+The upgrader hit real money stress
+in roughly one year out of three.
+
+72
+00:03:25,700 --> 00:03:29,080
+The anchor, only about one
+in seven—and for the anchor,
+
+73
+00:03:29,180 --> 00:03:32,920
+that stress basically vanished once
+their pay reached about ninety thousand.
+
+74
+00:03:33,140 --> 00:03:35,400
+That matches what happened
+in twenty twenty-three,
+
+75
+00:03:35,600 --> 00:03:38,900
+when Kahneman actually teamed up with
+the researcher who had disagreed with
+
+76
+00:03:38,920 --> 00:03:39,220
+him.
+
+77
+00:03:39,100 --> 00:03:42,220
+Together, they found that
+for the unhappiest people,
+
+78
+00:03:42,500 --> 00:03:45,000
+happiness climbed steeply up to
+about a hundred thousand dollars—
+
+79
+00:03:45,020 --> 00:03:46,760
+and then hit a wall.
+
+80
+00:03:47,200 --> 00:03:49,260
+Money fixed every problem money could fix.
+
+81
+00:03:49,660 --> 00:03:51,800
+After that, it had nothing left to cure.
+
+82
+00:03:52,280 --> 00:03:54,500
+That's why your first target
+isn't a nicer apartment.
+
+83
+00:03:55,040 --> 00:03:56,180
+It's a quieter mind.
+
+84
+00:03:56,700 --> 00:03:59,580
+Build six months of breathing room
+before you upgrade a single bill,
+
+85
+00:03:59,600 --> 00:04:03,620
+because peace of mind outperforms
+anything you can put in a shopping cart.
+
+86
+00:04:04,160 --> 00:04:06,460
+Think back to your first
+week in a nicer place.
+
+87
+00:04:06,480 --> 00:04:08,680
+The light coming through the windows.
+
+88
+00:04:09,140 --> 00:04:10,140
+The extra space.
+
+89
+00:04:10,720 --> 00:04:12,960
+That little hit of pride
+when you walked in the door.
+
+90
+00:04:13,420 --> 00:04:15,000
+Now try to remember month five.
+
+91
+00:04:15,500 --> 00:04:18,760
+You can't—because by month five,
+it was just your living room.
+
+92
+00:04:19,160 --> 00:04:22,800
+In two thousand ten, economists
+tracked nearly eight thousand people in
+
+93
+00:04:22,820 --> 00:04:24,500
+Germany for over fifteen years.
+
+94
+00:04:25,080 --> 00:04:27,600
+Every time income jumped,
+happiness jumped with it—
+
+95
+00:04:27,620 --> 00:04:30,440
+and then quietly drifted
+back toward where it started.
+
+96
+00:04:31,040 --> 00:04:34,640
+In our model, we assumed roughly half
+of a raise's emotional boost fades
+
+97
+00:04:34,660 --> 00:04:35,780
+within a couple of years.
+
+98
+00:04:35,800 --> 00:04:39,770
+That's a cautious estimate, and it's
+still enough to trap the upgrader.
+
+99
+00:04:40,020 --> 00:04:43,620
+They keep paying a higher monthly bill
+for a feeling that already checked out.
+
+100
+00:04:44,140 --> 00:04:47,180
+Your brain prices a raise
+by how it feels on day one,
+
+101
+00:04:47,300 --> 00:04:48,900
+assuming day one lasts forever.
+
+102
+00:04:49,560 --> 00:04:52,940
+If you want a raise to actually feel
+good, spend the first slice on things
+
+103
+00:04:52,960 --> 00:04:55,920
+that end—a trip, a dinner, an experience.
+
+104
+00:04:56,800 --> 00:04:58,060
+A trip turns into a memory.
+
+105
+00:04:58,560 --> 00:05:00,760
+A bigger car payment
+turns into your new floor.
+
+106
+00:05:01,480 --> 00:05:05,520
+Here's the question we teased earlier—and
+researchers actually put it to real
+
+107
+00:05:05,540 --> 00:05:06,140
+people.
+
+108
+00:05:06,640 --> 00:05:09,920
+Would you rather earn fifty thousand
+dollars in a world where everyone else
+
+109
+00:05:09,940 --> 00:05:11,170
+earns twenty-five?
+
+110
+00:05:11,760 --> 00:05:16,680
+Or earn a hundred thousand in a world
+where everyone else earns two hundred?
+
+111
+00:05:17,420 --> 00:05:20,187
+Roughly half of people
+took the fifty thousand.
+
+112
+00:05:20,440 --> 00:05:22,440
+Half the money—just to feel ahead.
+
+113
+00:05:23,180 --> 00:05:24,840
+It isn't just a survey quirk.
+
+114
+00:05:25,080 --> 00:05:28,580
+A two thousand five study found that
+when people's neighbors earned more,
+
+115
+00:05:28,960 --> 00:05:32,420
+their own happiness dropped—even when
+their own paycheck didn't move a single
+
+116
+00:05:32,440 --> 00:05:33,120
+dollar.
+
+117
+00:05:33,820 --> 00:05:36,300
+And that's the trap the
+upgrader walks straight into.
+
+118
+00:05:36,780 --> 00:05:40,200
+Every raise buys a nicer
+neighborhood, a pricier gym,
+
+119
+00:05:40,440 --> 00:05:41,700
+a wealthier friend group.
+
+120
+00:05:42,180 --> 00:05:45,360
+Every step up the ladder
+quietly swaps out the yardstick.
+
+121
+00:05:45,920 --> 00:05:49,780
+In our simulation, an anchor earning a
+hundred thousand ends up just as happy
+
+122
+00:05:49,800 --> 00:05:52,555
+as an upgrader earning
+about two hundred thousand.
+
+123
+00:05:52,780 --> 00:05:55,580
+Twice the salary, just to
+break even emotionally.
+
+124
+00:05:56,520 --> 00:05:59,860
+You don't have to move up the street
+every time you move up the pay scale.
+
+125
+00:06:00,280 --> 00:06:04,220
+Honestly, the cheapest raise you will
+ever get is keeping the same neighbors.
+
+126
+00:06:04,720 --> 00:06:08,060
+Picture two neighbors on the same
+block the morning layoffs hit.
+
+127
+00:06:08,420 --> 00:06:12,460
+One has a stretched mortgage, two car
+payments, and bills that demand every
+
+128
+00:06:12,480 --> 00:06:13,980
+paycheck arrive on time.
+
+129
+00:06:14,360 --> 00:06:17,220
+The other has a smaller place
+and a boring savings account.
+
+130
+00:06:17,680 --> 00:06:20,400
+Only one of them is refreshing
+their bank app in the grocery aisle.
+
+131
+00:06:20,420 --> 00:06:23,700
+Now, give the upgrader
+credit—they aren't miserable.
+
+132
+00:06:24,320 --> 00:06:28,060
+In our model, once careers got rolling,
+the upgrader actually felt slightly
+
+133
+00:06:28,080 --> 00:06:30,920
+happier than the anchor in
+about six years out of ten.
+
+134
+00:06:31,420 --> 00:06:32,040
+Better dinners.
+
+135
+00:06:32,540 --> 00:06:33,340
+Nicer house.
+
+136
+00:06:33,840 --> 00:06:35,560
+Their good years really
+are a little nicer.
+
+137
+00:06:36,300 --> 00:06:37,340
+Then the bad years arrive.
+
+138
+00:06:37,920 --> 00:06:41,440
+A layoff, a downturn,
+a bill nobody budgeted for.
+
+139
+00:06:41,840 --> 00:06:45,560
+Over thirty years, the upgrader spent
+roughly eight years stressed about
+
+140
+00:06:45,580 --> 00:06:46,060
+money.
+
+141
+00:06:46,320 --> 00:06:47,600
+The anchor spent about four.
+
+142
+00:06:47,620 --> 00:06:51,800
+Add up the whole career, and the anchor
+came out happier in about two careers
+
+143
+00:06:51,820 --> 00:06:52,620
+out of three.
+
+144
+00:06:53,100 --> 00:06:55,360
+Your brain grades a
+lifestyle on a sunny Tuesday.
+
+145
+00:06:55,860 --> 00:06:57,740
+Real life grades it on your worst Monday.
+
+146
+00:06:58,320 --> 00:07:01,620
+Before you lock in any monthly
+upgrade, picture your worst year—
+
+147
+00:07:01,640 --> 00:07:04,380
+and ask whether it still
+feels like an upgrade then.
+
+148
+00:07:04,860 --> 00:07:09,460
+So once extra money stops moving your
+own mood, what actually still works?
+
+149
+00:07:10,000 --> 00:07:11,380
+Psychologists tested that, too.
+
+150
+00:07:11,400 --> 00:07:15,660
+In two thousand eight, researchers handed
+strangers envelopes with either five
+
+151
+00:07:15,680 --> 00:07:17,760
+dollars or twenty dollars inside.
+
+152
+00:07:18,300 --> 00:07:19,920
+Half were told to spend it on themselves.
+
+153
+00:07:20,420 --> 00:07:22,420
+The other half had to
+spend it on someone else.
+
+154
+00:07:22,740 --> 00:07:26,540
+By that evening, the people who spent
+it on others were measurably happier—
+
+155
+00:07:26,880 --> 00:07:29,120
+and five dollars worked
+about as well as twenty.
+
+156
+00:07:29,300 --> 00:07:32,880
+They saw the exact same thing with
+employees receiving work bonuses.
+
+157
+00:07:33,420 --> 00:07:36,720
+How big the bonus was didn't
+predict who felt happier later.
+
+158
+00:07:37,200 --> 00:07:38,800
+How much they spent on other people did.
+
+159
+00:07:38,820 --> 00:07:43,020
+Past the bend, happiness stops
+being about how much money you have—
+
+160
+00:07:43,200 --> 00:07:45,040
+and starts being about where you aim it.
+
+161
+00:07:45,600 --> 00:07:49,500
+When spending on yourself stops working,
+your brain's default move is to spend
+
+162
+00:07:49,520 --> 00:07:50,320
+more on yourself.
+
+163
+00:07:50,860 --> 00:07:54,340
+Instead, point part of the surplus
+outward: a friend's dinner,
+
+164
+00:07:54,620 --> 00:07:57,880
+a family emergency, a cause
+you actually care about.
+
+165
+00:07:58,240 --> 00:08:01,460
+That's the one kind of spending that
+still moves the needle when upgrades stop
+
+166
+00:08:01,480 --> 00:08:01,960
+working.
+
+167
+00:08:02,600 --> 00:08:05,760
+Think back to the number you locked in
+your head at the start of this video.
+
+168
+00:08:05,780 --> 00:08:10,780
+Now ask yourself honestly: how many
+times have you already passed an older
+
+169
+00:08:10,800 --> 00:08:13,960
+version of that number, only
+to move the goalpost again?
+
+170
+00:08:14,380 --> 00:08:18,560
+In our model, the real bend shows up
+once three simple boxes are checked.
+
+171
+00:08:19,060 --> 00:08:20,040
+Your bills are covered.
+
+172
+00:08:20,400 --> 00:08:22,080
+Something is invested every month.
+
+173
+00:08:22,360 --> 00:08:25,240
+And you have about six months
+of living costs sitting in cash.
+
+174
+00:08:25,740 --> 00:08:29,700
+For most people, that arrives way earlier
+than the flashy salary they'd name
+
+175
+00:08:29,720 --> 00:08:30,640
+at a dinner party.
+
+176
+00:08:31,180 --> 00:08:32,560
+And here's the honest limit of money.
+
+177
+00:08:32,580 --> 00:08:36,900
+That twenty twenty-three study also
+showed that for already-happy people,
+
+178
+00:08:37,040 --> 00:08:40,290
+extra income kept helping
+well past a hundred thousand.
+
+179
+00:08:40,440 --> 00:08:43,000
+For deeply unhappy people, it stalled out.
+
+180
+00:08:43,440 --> 00:08:46,820
+If the pain comes from loneliness,
+burnout, or a job you dread,
+
+181
+00:08:47,200 --> 00:08:48,800
+a bigger paycheck can't reach it.
+
+182
+00:08:49,160 --> 00:08:52,880
+Write your enough number on paper today,
+while you aren't chasing anything.
+
+183
+00:08:53,280 --> 00:08:56,140
+When the next raise lands,
+measure it against that paper—
+
+184
+00:08:56,440 --> 00:08:57,860
+not against the people around you.
+
+185
+00:08:57,880 --> 00:09:01,340
+Everything past it can buy
+back your time, your freedom,
+
+186
+00:09:01,540 --> 00:09:02,840
+or someone else's relief.
+
+187
+00:09:03,460 --> 00:09:05,460
+That's the real answer
+to the salary question.
+
+188
+00:09:05,880 --> 00:09:09,323
+Hold your lifestyle steady, and the
+bend hits around a hundred and ten
+
+189
+00:09:09,343 --> 00:09:10,154
+thousand dollars.
+
+190
+00:09:10,260 --> 00:09:14,100
+Keep upgrading every time you earn more,
+and the finish line keeps sprinting
+
+191
+00:09:14,120 --> 00:09:17,580
+ahead of you, all the way past
+a hundred and seventy thousand.
+
+192
+00:09:17,700 --> 00:09:21,280
+Money isn't useless past that
+line—it still buys options,
+
+193
+00:09:21,500 --> 00:09:22,760
+safety, and generosity.
+
+194
+00:09:23,460 --> 00:09:27,000
+It just stops doing the emotional
+magic trick we keep expecting it to do.
+
+195
+00:09:27,700 --> 00:09:31,760
+So if you've ever hit a paycheck you
+swore would finally make you feel calm,
+
+196
+00:09:32,040 --> 00:09:34,420
+and it didn't, nothing is wrong with you.
+
+197
+00:09:34,740 --> 00:09:38,460
+Your brain was built to track change
+and status, in a world that feeds you
+
+198
+00:09:38,480 --> 00:09:39,610
+both nonstop.
+
+199
+00:09:40,100 --> 00:09:41,640
+You don't have to out-earn that wiring.
+
+200
+00:09:42,080 --> 00:09:43,680
+You just have to stop moving the line.
+
+201
+00:09:44,380 --> 00:09:47,640
+If this video brought you value, hit
+like and share it with someone who might
+
+202
+00:09:47,660 --> 00:09:48,200
+need it.
+
+203
+00:09:48,500 --> 00:09:51,680
+Maybe a friend who keeps chasing the
+next promotion thinking it will finally
+
+204
+00:09:51,700 --> 00:09:52,400
+fix everything.
+
+205
+00:09:52,420 --> 00:09:56,800
+Maybe someone who hit their dream salary
+and quietly wonders why they still
+
+206
+00:09:56,820 --> 00:09:57,580
+feel stressed.
+
+207
+00:09:58,300 --> 00:10:01,360
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+208
+00:10:01,380 --> 00:10:02,360
+someone see it.
+
+209
+00:10:02,820 --> 00:10:04,940
+Thank you for staying with
+me until the very end.
+
+210
+00:10:05,340 --> 00:10:08,400
+Drop a comment below with the money
+myth you want us to test next,
+
+211
+00:10:08,760 --> 00:10:12,220
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+212
+00:10:12,240 --> 00:10:14,140
+into the hidden psychology of money.
+
+213
+00:10:14,680 --> 00:10:16,380
+Goodbye, and see you next time.

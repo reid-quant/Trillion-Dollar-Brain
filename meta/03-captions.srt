@@ -1,0 +1,891 @@
+1
+00:00:00,000 --> 00:00:01,720
+Six years at the same company.
+
+2
+00:00:02,080 --> 00:00:03,840
+You know where every file lives.
+
+3
+00:00:04,240 --> 00:00:07,240
+Your boss hands you the messy
+projects nobody else can fix.
+
+4
+00:00:07,640 --> 00:00:10,480
+And this year, your raise
+is three percent. Again.
+
+5
+00:00:11,200 --> 00:00:14,940
+Then a coworker who left two years ago
+casually mentions what they make now.
+
+6
+00:00:15,260 --> 00:00:17,000
+Same degree. Same skills.
+
+7
+00:00:17,520 --> 00:00:18,660
+Way bigger number.
+
+8
+00:00:19,140 --> 00:00:21,600
+They didn't get smarter—they
+just walked out the door.
+
+9
+00:00:22,120 --> 00:00:23,940
+Your company isn't rewarding your loyalty.
+
+10
+00:00:24,540 --> 00:00:25,620
+It's pricing it in.
+
+11
+00:00:25,820 --> 00:00:28,860
+To see what loyalty actually
+costs over a lifetime,
+
+12
+00:00:29,240 --> 00:00:33,760
+we split one person into two parallel
+lives across twenty thousand simulated
+
+13
+00:00:33,780 --> 00:00:35,080
+forty-year careers.
+
+14
+00:00:35,680 --> 00:00:39,720
+Same talent, same promotions,
+same recessions, same luck.
+
+15
+00:00:40,480 --> 00:00:43,600
+Life one stays loyal—one
+employer, start to finish.
+
+16
+00:00:44,160 --> 00:00:47,840
+Life two switches employers roughly
+every three years until forty,
+
+17
+00:00:48,000 --> 00:00:48,980
+then settles down.
+
+18
+00:00:49,320 --> 00:00:53,140
+Over a career, the mover earned about
+two hundred and eighty thousand dollars
+
+19
+00:00:53,160 --> 00:00:54,660
+more, in today's dollars.
+
+20
+00:00:55,000 --> 00:00:57,560
+And almost none of that gap
+showed up in the first decade.
+
+21
+00:00:58,140 --> 00:01:01,200
+If staying costs that much,
+why do smart people stay?
+
+22
+00:01:01,700 --> 00:01:05,820
+Back in nineteen eighty-eight, two
+economists named it status quo bias.
+
+23
+00:01:06,280 --> 00:01:10,100
+When they studied real employees choosing
+health plans and retirement funds,
+
+24
+00:01:10,260 --> 00:01:13,440
+long-time workers clung to
+their old plans while new hires—
+
+25
+00:01:13,460 --> 00:01:16,740
+looking at the exact same
+menu—picked better ones.
+
+26
+00:01:17,280 --> 00:01:18,780
+Staying never feels like a decision.
+
+27
+00:01:18,800 --> 00:01:22,180
+It feels like doing nothing,
+and doing nothing feels safe.
+
+28
+00:01:22,640 --> 00:01:26,220
+Except staying is a decision you
+sign off on every single year—
+
+29
+00:01:26,420 --> 00:01:28,060
+just without ever picking up a pen.
+
+30
+00:01:28,560 --> 00:01:31,460
+Before you quit your job tomorrow,
+though, wait for the twist.
+
+31
+00:01:32,160 --> 00:01:35,240
+Even after earning two hundred
+and eighty thousand dollars more,
+
+32
+00:01:35,420 --> 00:01:38,580
+the mover retired only about
+thirty thousand dollars richer.
+
+33
+00:01:39,200 --> 00:01:41,480
+In the final chapter, we'll
+show where the rest vanished—
+
+34
+00:01:41,500 --> 00:01:45,820
+and how one simple fix turns it into
+three hundred and fifty thousand.
+
+35
+00:01:46,380 --> 00:01:49,890
+Put both versions of you side
+by side at age thirty-five.
+
+36
+00:01:50,220 --> 00:01:54,220
+The loyal one has a respected title,
+a favorite mug in the break room,
+
+37
+00:01:54,360 --> 00:01:56,920
+and a manager who calls them
+the backbone of the team.
+
+38
+00:01:57,320 --> 00:02:00,780
+The mover has a fresh badge and
+a string of awkward first weeks.
+
+39
+00:02:01,080 --> 00:02:03,860
+Nobody in the room thinks the
+loyal one is falling behind.
+
+40
+00:02:04,440 --> 00:02:06,380
+And at thirty-five, they barely are.
+
+41
+00:02:06,800 --> 00:02:10,040
+The total pay gap so far is
+only about ten thousand dollars.
+
+42
+00:02:10,240 --> 00:02:12,680
+Over ten years, that's
+basically coffee money.
+
+43
+00:02:13,000 --> 00:02:14,560
+Here's why it gets brutal later.
+
+44
+00:02:14,880 --> 00:02:19,720
+A raise isn't a one-time bonus—it resets
+the floor for every raise after it.
+
+45
+00:02:19,940 --> 00:02:23,520
+A tiny gap in your thirties quietly
+multiplies through your forties and
+
+46
+00:02:23,540 --> 00:02:24,260
+fifties.
+
+47
+00:02:24,420 --> 00:02:29,020
+By sixty-five, that harmless ten
+thousand has snowballed into about two
+
+48
+00:02:29,040 --> 00:02:30,760
+hundred and eighty thousand dollars.
+
+49
+00:02:31,180 --> 00:02:34,880
+Your brain panics at a sudden bill,
+and sleeps right through a loss that drips
+
+50
+00:02:34,900 --> 00:02:36,440
+out one percent at a time.
+
+51
+00:02:36,760 --> 00:02:41,020
+Once a year—even when you love your
+job—check what your exact role pays on
+
+52
+00:02:41,040 --> 00:02:41,980
+the open market.
+
+53
+00:02:42,240 --> 00:02:44,780
+You can't negotiate a
+gap you refuse to see.
+
+54
+00:02:45,320 --> 00:02:47,620
+Notice who gets the Friday
+afternoon emergency.
+
+55
+00:02:48,340 --> 00:02:49,820
+Who covers when someone quits.
+
+56
+00:02:50,360 --> 00:02:52,960
+Who absorbs the extra project
+without a title change.
+
+57
+00:02:53,540 --> 00:02:56,120
+It's almost never the person
+taking recruiter calls.
+
+58
+00:02:56,740 --> 00:02:58,860
+It's the person everyone knows won't walk.
+
+59
+00:02:59,420 --> 00:03:02,960
+In twenty twenty-three, researchers
+ran experiments with nearly fourteen
+
+60
+00:03:02,980 --> 00:03:04,140
+hundred managers.
+
+61
+00:03:04,680 --> 00:03:08,680
+When a worker was described as loyal,
+managers were significantly more likely
+
+62
+00:03:08,700 --> 00:03:11,200
+to pile unpaid extra work onto them.
+
+63
+00:03:11,580 --> 00:03:16,260
+Worse, it looped: accepting the extra
+load made them look even more loyal,
+
+64
+00:03:16,540 --> 00:03:18,660
+putting them first in
+line the next time, too.
+
+65
+00:03:19,100 --> 00:03:20,960
+Those managers weren't cartoon villains.
+
+66
+00:03:21,460 --> 00:03:23,900
+They just treated loyalty
+as willingness to sacrifice.
+
+67
+00:03:24,740 --> 00:03:27,480
+Now think about how raise
+budgets actually get divided.
+
+68
+00:03:27,840 --> 00:03:29,620
+Money flows toward flight risk.
+
+69
+00:03:29,940 --> 00:03:31,080
+If your company is sure you
+
+70
+00:03:31,100 --> 00:03:33,640
+aren't leaving, every
+rational instinct tells them
+
+71
+00:03:33,660 --> 00:03:36,180
+to spend the raise budget
+on someone they might lose.
+
+72
+00:03:36,740 --> 00:03:39,780
+Be loyal to your craft and
+to the coworkers you respect—
+
+73
+00:03:40,360 --> 00:03:41,820
+never to an outdated salary.
+
+74
+00:03:42,620 --> 00:03:46,920
+Quiet certainty is the most expensive
+gift you can hand an employer for free.
+
+75
+00:03:47,360 --> 00:03:51,320
+Think of something you kept paying for
+way too long just because canceling
+
+76
+00:03:51,340 --> 00:03:51,960
+felt annoying.
+
+77
+00:03:52,540 --> 00:03:52,960
+A gym.
+
+78
+00:03:53,460 --> 00:03:54,160
+A phone plan.
+
+79
+00:03:54,600 --> 00:03:56,520
+A job you outgrew three years ago.
+
+80
+00:03:56,900 --> 00:04:00,580
+You didn't stay because it was great—you
+stayed because staying required zero
+
+81
+00:04:00,600 --> 00:04:01,560
+paperwork.
+
+82
+00:04:02,040 --> 00:04:04,940
+Economist Steven Levitt tested
+this in a wild experiment.
+
+83
+00:04:05,540 --> 00:04:08,320
+He invited thousands of people who
+were stuck on major life decisions—
+
+84
+00:04:08,340 --> 00:04:12,580
+like whether to quit their job—to
+let a literal coin flip decide.
+
+85
+00:04:13,060 --> 00:04:14,620
+Heads: make the change.
+
+86
+00:04:15,040 --> 00:04:16,340
+Tails: stay put.
+
+87
+00:04:16,780 --> 00:04:19,520
+People who got heads were much
+more likely to pull the trigger—
+
+88
+00:04:19,980 --> 00:04:23,240
+and six months later, they reported
+being happier than the people whose coin
+
+89
+00:04:23,260 --> 00:04:24,300
+told them to stay.
+
+90
+00:04:24,960 --> 00:04:29,340
+His takeaway was blunt: when life
+gets big, humans are way too cautious.
+
+91
+00:04:30,020 --> 00:04:33,680
+We blow up the fear of a bad move and
+completely ignore the quiet tax of
+
+92
+00:04:33,700 --> 00:04:34,620
+standing still.
+
+93
+00:04:35,100 --> 00:04:38,780
+Try this once a year: ask yourself,
+if I were applying here today,
+
+94
+00:04:38,800 --> 00:04:42,400
+knowing everything I know, would
+I accept this job at this pay?
+
+95
+00:04:42,980 --> 00:04:44,520
+If yes, stay proudly.
+
+96
+00:04:45,120 --> 00:04:47,900
+If no, stop pretending
+staying isn't a choice.
+
+97
+00:04:48,560 --> 00:04:51,320
+Now here's the good news if
+you actually like your team.
+
+98
+00:04:51,600 --> 00:04:55,080
+The mover's edge is much smaller
+than most career gurus claim.
+
+99
+00:04:55,700 --> 00:04:59,480
+We asked our simulation one simple
+question: how much bigger would the loyal
+
+100
+00:04:59,500 --> 00:05:02,360
+worker's annual raise have
+to be to beat the mover?
+
+101
+00:05:02,940 --> 00:05:04,220
+The answer wasn't five percent.
+
+102
+00:05:04,240 --> 00:05:06,920
+It was less than half a
+percentage point a year.
+
+103
+00:05:07,360 --> 00:05:10,280
+Give the loyal worker just half
+a point more on each raise,
+
+104
+00:05:10,660 --> 00:05:14,132
+and they didn't just catch up—they
+finished about a hundred thousand dollars
+
+105
+00:05:14,152 --> 00:05:16,840
+ahead, without a single
+awkward onboarding week.
+
+106
+00:05:17,420 --> 00:05:20,280
+That extra half point rarely
+shows up as a thank-you.
+
+107
+00:05:20,540 --> 00:05:21,780
+It shows up as leverage.
+
+108
+00:05:22,280 --> 00:05:25,500
+Your boss can easily brush off
+a feeling that you deserve more.
+
+109
+00:05:25,860 --> 00:05:28,080
+It's much harder to brush
+off real market numbers—
+
+110
+00:05:28,100 --> 00:05:30,320
+or a competing offer in writing.
+
+111
+00:05:31,060 --> 00:05:33,900
+Every two years, test your
+market value for real.
+
+112
+00:05:34,340 --> 00:05:35,620
+Take one recruiter call.
+
+113
+00:05:35,860 --> 00:05:38,140
+Interview for one role
+you'd actually accept.
+
+114
+00:05:38,720 --> 00:05:39,760
+Sometimes you'll leave.
+
+115
+00:05:40,140 --> 00:05:43,960
+More often, you'll discover that simply
+being able to leave was the raise.
+
+116
+00:05:44,700 --> 00:05:48,180
+Think about how lightweight your life
+is in your twenties. Smaller bills.
+
+117
+00:05:48,580 --> 00:05:49,680
+Fewer dependents.
+
+118
+00:05:49,880 --> 00:05:52,520
+Nobody expects your résumé
+to look like a straight line.
+
+119
+00:05:53,000 --> 00:05:56,440
+That happens to be the exact window
+when switching pays the most.
+
+120
+00:05:56,780 --> 00:06:00,260
+A classic nineteen ninety-two study
+tracked young workers through their first
+
+121
+00:06:00,280 --> 00:06:04,380
+decade and found the typical person
+held seven jobs in ten years—
+
+122
+00:06:04,840 --> 00:06:08,260
+and those switches drove at least a
+third of all their early wage growth.
+
+123
+00:06:08,860 --> 00:06:11,160
+Our simulation hits the exact same curve.
+
+124
+00:06:11,560 --> 00:06:14,060
+A worker who switched only
+during their first seven years—
+
+125
+00:06:14,080 --> 00:06:18,009
+and then stayed loyal for the rest of
+their life—still earned about a hundred
+
+126
+00:06:18,029 --> 00:06:19,680
+and twenty thousand dollars more.
+
+127
+00:06:20,160 --> 00:06:24,040
+Almost half the entire lifetime gain,
+from just a couple of early moves.
+
+128
+00:06:24,580 --> 00:06:27,600
+A raise at twenty-eight
+compounds for nearly forty years.
+
+129
+00:06:28,080 --> 00:06:30,980
+The same raise at fifty-five
+only has ten years left.
+
+130
+00:06:31,500 --> 00:06:34,140
+If you're early in your career and
+you've stopped learning and stopped
+
+131
+00:06:34,160 --> 00:06:38,620
+growing, don't wait it out—that's
+the most expensive time to sit still.
+
+132
+00:06:39,100 --> 00:06:43,520
+Before this turns into "switch jobs
+every two years no matter what," look at
+
+133
+00:06:43,540 --> 00:06:46,020
+the ugly side most career posts leave out.
+
+134
+00:06:46,580 --> 00:06:51,000
+In our simulation, roughly one job
+switch in three actually paid less than
+
+135
+00:06:51,020 --> 00:06:52,000
+staying would have.
+
+136
+00:06:52,240 --> 00:06:55,920
+And more than four out of five movers
+made at least one jump they'd regret on
+
+137
+00:06:55,940 --> 00:06:56,320
+paper.
+
+138
+00:06:57,000 --> 00:06:58,960
+Real job markets swing hard, too.
+
+139
+00:06:59,420 --> 00:07:03,680
+In twenty twenty-five, one Federal Reserve
+tracker showed job stayers actually
+
+140
+00:07:03,700 --> 00:07:07,260
+out-earning switchers for six
+straight months—a rare flip.
+
+141
+00:07:07,820 --> 00:07:11,580
+By mid twenty twenty-six, payroll data
+showed switchers pulling ahead again.
+
+142
+00:07:12,080 --> 00:07:16,180
+When we simulated a sluggish job market,
+the mover's lifetime edge shrank to
+
+143
+00:07:16,200 --> 00:07:17,710
+about forty thousand dollars.
+
+144
+00:07:17,880 --> 00:07:19,980
+In a hot market, it nearly doubled.
+
+145
+00:07:20,420 --> 00:07:23,780
+So move toward a number, never
+just away from a bad manager.
+
+146
+00:07:24,360 --> 00:07:27,640
+Line up the offer before you resign,
+and check the retirement match and
+
+147
+00:07:27,660 --> 00:07:29,540
+vesting schedule before you sign.
+
+148
+00:07:30,060 --> 00:07:34,100
+A bad boss is a great reason to start
+looking—and a terrible reason to grab
+
+149
+00:07:34,120 --> 00:07:34,940
+the first exit.
+
+150
+00:07:35,580 --> 00:07:37,380
+Now back to the twist from the beginning.
+
+151
+00:07:37,700 --> 00:07:40,760
+The mover earned two hundred and
+eighty thousand dollars more—
+
+152
+00:07:40,780 --> 00:07:43,840
+yet retired only about
+thirty thousand richer.
+
+153
+00:07:44,280 --> 00:07:46,520
+How do you lose a
+quarter-million-dollar head start?
+
+154
+00:07:46,540 --> 00:07:50,880
+Part of it leaked during the transitions:
+an unpaid gap between jobs,
+
+155
+00:07:50,900 --> 00:07:55,360
+an unvested employer match left behind,
+or being the newest hire when layoffs
+
+156
+00:07:55,380 --> 00:07:56,000
+hit.
+
+157
+00:07:56,380 --> 00:07:58,600
+But most of it disappeared
+the ordinary way.
+
+158
+00:07:58,820 --> 00:08:02,620
+Every time a new job bumped their
+paycheck, they kept saving the exact same
+
+159
+00:08:02,640 --> 00:08:06,860
+small percentage—and let the rest turn
+into a nicer lease and a shinier car.
+
+160
+00:08:07,320 --> 00:08:10,160
+So we ran one final version:
+the careful mover.
+
+161
+00:08:10,400 --> 00:08:14,520
+They lined up every offer before quitting,
+negotiated a signing bonus to cover
+
+162
+00:08:14,540 --> 00:08:18,600
+any lost match, and automatically
+banked half of every switch raise before
+
+163
+00:08:18,620 --> 00:08:19,980
+their first paycheck hit.
+
+164
+00:08:20,520 --> 00:08:24,220
+That worker retired about three hundred
+and fifty thousand dollars richer than
+
+165
+00:08:24,240 --> 00:08:27,600
+the loyal stayer—and won in
+roughly four out of five careers.
+
+166
+00:08:28,160 --> 00:08:30,300
+Getting a bigger offer
+is only half the move.
+
+167
+00:08:30,600 --> 00:08:34,180
+Keeping half of it before your lifestyle
+absorbs it is what actually turns a
+
+168
+00:08:34,200 --> 00:08:35,700
+career jump into freedom.
+
+169
+00:08:36,300 --> 00:08:39,180
+Loyal employees don't fall
+behind because they're naive.
+
+170
+00:08:39,560 --> 00:08:43,260
+They fall behind quietly,
+one tiny raise gap at a time,
+
+171
+00:08:43,460 --> 00:08:47,060
+inside a system designed to pay for
+flight risk instead of gratitude.
+
+172
+00:08:47,780 --> 00:08:49,680
+Measure your market value once a year.
+
+173
+00:08:50,000 --> 00:08:52,400
+Stay on purpose, never on autopilot.
+
+174
+00:08:52,920 --> 00:08:57,200
+Build real leverage, move while moving
+is cheap, and bank half of every jump.
+
+175
+00:08:58,460 --> 00:09:01,580
+Loyalty is a good human
+instinct—for almost all of history,
+
+176
+00:09:01,600 --> 00:09:03,580
+sticking with your tribe kept you alive.
+
+177
+00:09:04,080 --> 00:09:06,580
+If you stayed somewhere too
+long, you weren't foolish.
+
+178
+00:09:07,240 --> 00:09:10,580
+You were being a solid teammate in a
+game that doesn't always pay for it.
+
+179
+00:09:10,920 --> 00:09:14,700
+Keep caring about your team—just stop
+letting anyone price your loyalty for
+
+180
+00:09:14,720 --> 00:09:15,240
+free.
+
+181
+00:09:16,040 --> 00:09:19,500
+If this video brought you value, hit
+like and share it with someone who might
+
+182
+00:09:19,520 --> 00:09:20,100
+need it.
+
+183
+00:09:20,440 --> 00:09:23,980
+Maybe a coworker who's been carrying
+the whole team on three-percent raises.
+
+184
+00:09:24,640 --> 00:09:27,600
+Maybe a friend who keeps putting off
+checking what they're actually worth.
+
+185
+00:09:28,180 --> 00:09:31,320
+Sometimes hearing a pattern named out
+loud is the first thing that helps
+
+186
+00:09:31,340 --> 00:09:32,320
+someone see it.
+
+187
+00:09:33,100 --> 00:09:35,160
+Thank you for staying with
+me until the very end.
+
+188
+00:09:35,460 --> 00:09:38,400
+Drop a comment below with the money
+myth you want us to test next,
+
+189
+00:09:38,660 --> 00:09:42,020
+and subscribe and turn on notifications
+so you don't miss the next deep dive
+
+190
+00:09:42,040 --> 00:09:43,880
+into the hidden psychology of money.
+
+191
+00:09:44,420 --> 00:09:45,940
+Goodbye, and see you next time.
